@@ -42,6 +42,7 @@ I build software that makes complex information easier to understand and use. My
 | [aftercheck](https://github.com/imssurya/aftercheck/pull/16) | Telegram notification integration with input validation, escaping, token redaction and regression coverage | Merged |
 | [TharOS](https://github.com/tharushaudana/TharOS/pull/5) | Regression coverage for schedule parsing, month-end and leap-year handling, and memory safety | Merged |
 | [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open for review |
+| [Google quota-monitoring-solution #105](https://github.com/google/quota-monitoring-solution/pull/105) | Validate quota thresholds before scanning with Java regression tests and Terraform validation | Draft; full Maven build pending |
 
 These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
