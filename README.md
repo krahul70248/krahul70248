@@ -37,7 +37,7 @@ I built BizPilot AI to help business owners turn everyday operational records in
 - **Gemini Business Doctor and copilot:** consent-based explanations, daily briefings, invoice extraction, marketing drafts and proposed actions; owners review suggestions before acting.
 - **Business management:** CRM and follow-ups, branch profiles, role-limited team reports, commercial invoices, catalog and CSV exports, merchant-owned payment and accounting integration workflows.
 - **Engineering:** JavaScript and Node.js, Cloudflare Workers API, transactional D1 storage, Auth0 identity, tenant-scoped records, input validation, AI usage limits and regression testing.
-- **Quality evidence:** the documented December 2026 review covered 27 signed-in navigation destinations; five CI workflows passed on the documented verification commit. Live merchant settlement, external provider approval, independent security assessment and full recovery testing remain pending.
+- **Quality evidence:** December 2026 verification covered 27 signed-in navigation destinations, 100 synthetic business scenarios across 10 profiles and 9 industries, and 500 concurrent synthetic workspaces. Local recovery testing used one million synthetic transactions with 100/100 tenant datasets restored. These are controlled tests, not real customer or production-scale results. Live merchant settlement, independent security assessment and production-scale validation remain pending.
 
 [Live workspace](https://bizpilot-ai.krahul70248.workers.dev/) · [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification report](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [Automated checks](https://github.com/krahul70248/BizPilot-AI/actions)
 
@@ -59,6 +59,7 @@ I built BizPilot AI to help business owners turn everyday operational records in
 | [DeepSeek-VL2 #159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) | Fix DeepSeekV2 prompt formatting for registered user roles; add dependency-free regression tests | Open for review |
 | [DeepSeek-VL2 #160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) | Fix extreme-aspect-ratio image preview crashes and JPEG data URI MIME type; add Pillow regression tests | Open for review |
 | [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
+| [DeepSeek-VL2 #162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; five focused regression tests passed | Open for review; full inference pending |
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
