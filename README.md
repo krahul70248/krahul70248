@@ -1,43 +1,50 @@
-<h1 align="center">Hi, I'm Rahul Kumar 👋</h1>
-<p align="center"><strong>AI/ML • Natural Language Processing • Generative AI • Software Development</strong></p>
+# Hi, I'm Rahul Kumar
 
-## About me
+**Computer Science & Artificial Intelligence | IIIT Lucknow**
 
-I'm a computer science student exploring practical applications of AI, machine learning and software engineering. I enjoy working with Python, language models, retrieval systems and blockchain technologies.
+I build practical AI applications that connect machine learning, software engineering and real-world problems. My current interests include NLP, generative AI, retrieval-augmented generation (RAG), business intelligence and full-stack development.
+
+[![Portfolio](https://img.shields.io/badge/Live_Project-BizPilot_AI-147B6D?style=flat-square)](https://bizpilot-ai.krahul70248.workers.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul_Kumar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rahul-kumar-k70249/)
 
 ## Featured projects
 
-| Project | Focus |
-| --- | --- |
-| [VidSense AI — Video Q&A](https://github.com/krahul70248/Video-Q-A) | YouTube audio transcription, summarization and retrieval-augmented question answering |
-| [Edu CRM](https://github.com/krahul70248/edu-crm) | Education CRM project |
-| [Block Chain](https://github.com/krahul70248/Block_Chain) | Blockchain development with Solidity |
+| Project | What it does | Technologies |
+| --- | --- | --- |
+| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI) · [Live application](https://bizpilot-ai.krahul70248.workers.dev/) | Business operations, sales analytics, inventory, forecasting and AI-assisted decisions. | JavaScript, Cloudflare Workers, D1, Gemini, Auth0 |
+| [VidSense AI](https://github.com/krahul70248/Video-Q-A) | Video transcription, summarization and retrieval-augmented question answering. | Python, Whisper, BART, ChromaDB, Gemini |
+| [Blockchain exploration](https://github.com/krahul70248/Block_Chain) · [Additional experiments](https://github.com/krahul70248/Blockchain) | Blockchain learning and experiments. | Blockchain development |
+| [Edu CRM](https://github.com/krahul70248/edu-crm) | Exploration of the upstream IDURAR open-source ERP/CRM project. | MERN stack |
 
-## Technologies I'm working with
+### Project spotlight: BizPilot AI
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+Built to help business owners turn recorded transactions into useful decisions. The platform combines deterministic calculations with optional AI explanations, rather than treating generated text as financial truth.
 
-## Learning focus
+- [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6)
+- [Financial intelligence staging](https://github.com/krahul70248/BizPilot-AI/tree/proof-intelligence-staging) — isolated simulations and verification; distinct from production.
+- [Business owner guide](https://github.com/krahul70248/BizPilot-AI/blob/proof-intelligence-staging/v6/docs/getting-started-business-owner.md)
 
-- NLP and transformer models
-- Retrieval-augmented generation and semantic search
-- Machine learning and deep learning
-- Building well-documented, reproducible software projects
+## Technical interests and tools
+
+**AI and machine learning:** Python · PyTorch · Hugging Face · NLP · RAG · Gemini  
+**Software engineering:** JavaScript · HTML/CSS · REST APIs · SQL · Node.js · Git  
+**Infrastructure:** Cloudflare Workers · D1 · Auth0 · automated testing  
+**Exploring:** Solidity · blockchain · reproducible ML experiments
+
+## Currently learning
+
+- NLP models and language understanding
+- Reliable AI systems grounded in actual data
+- Full-stack engineering, testing and secure software design
+- Applied machine learning and business analytics
 
 ## GitHub activity
 
-[View my contribution activity and achievements](https://github.com/krahul70248)
+[View my public contributions, repositories and achievements](https://github.com/krahul70248)
 
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=krahul70248&show_icons=true&theme=transparent)
-
 ![GitHub streak](https://streak-stats.demolab.com?user=krahul70248&theme=transparent)
 
 ---
 
-Thanks for visiting my profile!
+Open to learning, collaboration and meaningful AI/software engineering projects.
