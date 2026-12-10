@@ -28,6 +28,14 @@ Built to help business owners turn recorded transactions into useful decisions. 
 - [Financial intelligence staging](https://github.com/krahul70248/BizPilot-AI/tree/proof-intelligence-staging) — isolated simulations and verification; distinct from production.
 - [Business owner guide](https://github.com/krahul70248/BizPilot-AI/blob/proof-intelligence-staging/v6/docs/getting-started-business-owner.md)
 
+## Collaborate
+
+Interested in AI, business intelligence or blockchain experiments? Start with a reproducible issue, documentation improvement or a tested fix.
+
+- [BizPilot AI contribution guide](https://github.com/krahul70248/BizPilot-AI/blob/main/CONTRIBUTING.md) · [Report a bug](https://github.com/krahul70248/BizPilot-AI/issues/new?template=bug_report.md) · [Security policy](https://github.com/krahul70248/BizPilot-AI/security/policy)
+- [VidSense AI contribution guide](https://github.com/krahul70248/Video-Q-A/blob/main/CONTRIBUTING.md)
+- [Blockchain experiments](https://github.com/krahul70248/Blockchain/blob/main/CONTRIBUTING.md) · [Block_Chain](https://github.com/krahul70248/Block_Chain/blob/main/CONTRIBUTING.md)
+
 ## Technical interests and tools
 
 **AI and machine learning:** Python · PyTorch · Hugging Face · NLP · RAG · Gemini  
