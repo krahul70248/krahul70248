@@ -18,6 +18,10 @@ I build practical AI applications that connect machine learning, software engine
 
 ### Project spotlight: BizPilot AI
 
+[![BizPilot responsive tests](https://github.com/krahul70248/BizPilot-AI/actions/workflows/browser-responsive.yml/badge.svg?branch=main)](https://github.com/krahul70248/BizPilot-AI/actions/workflows/browser-responsive.yml?query=branch%3Amain)
+
+[View automated build and test results](https://github.com/krahul70248/BizPilot-AI/actions)
+
 Built to help business owners turn recorded transactions into useful decisions. The platform combines deterministic calculations with optional AI explanations, rather than treating generated text as financial truth.
 
 - [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6)
