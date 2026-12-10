@@ -44,6 +44,8 @@ I build software that makes complex information easier to understand and use. My
 | [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open for review |
 | [Google quota-monitoring-solution #105](https://github.com/google/quota-monitoring-solution/pull/105) | Validate quota thresholds before scanning with Java regression tests and Terraform validation | Draft; full Maven build pending |
 | [DeepSeek-VL2 #159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) | Fix DeepSeekV2 prompt formatting for registered user roles; add dependency-free regression tests | Open for review |
+| [DeepSeek-VL2 #160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) | Fix extreme-aspect-ratio image preview crashes and JPEG data URI MIME type; add Pillow regression tests | Open for review |
+| [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
 
 These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
