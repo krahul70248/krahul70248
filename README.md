@@ -2,9 +2,15 @@
 
 **Computer Science & Artificial Intelligence · IIIT Lucknow**
 
-I build software that makes complex information easier to understand and use. My focus is applied AI, NLP, retrieval-augmented generation (RAG), full-stack engineering and dependable systems.
+I am a Computer Science & AI student building learning tools and business software. I enjoy solving practical engineering problems in applied AI, NLP, retrieval-augmented generation (RAG), full-stack development and reliable systems.
+
+**Open to software engineering and AI/ML internships and research-oriented open-source collaboration.**
 
 [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [VidSense AI — live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [BizPilot AI — live](https://bizpilot-ai.krahul70248.workers.dev/)
+
+[Projects](#selected-projects) · [Engineering interests](#engineering-interests) · [Open-source contributions](#open-source-contributions)
+
+**Contribution highlights:** two verified merged upstream PRs ([aftercheck #16](https://github.com/imssurya/aftercheck/pull/16), [TharOS #5](https://github.com/tharushaudana/TharOS/pull/5)). Additional proposed fixes in Google and DeepSeek are listed below with their review status.
 
 ## Selected projects
 
@@ -54,7 +60,7 @@ I built BizPilot AI to help business owners turn everyday operational records in
 | [DeepSeek-VL2 #160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) | Fix extreme-aspect-ratio image preview crashes and JPEG data URI MIME type; add Pillow regression tests | Open for review |
 | [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
 
-These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
+The externally owned pinned repositories are projects I have contributed to, not projects I own. These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
 ## Open-source collaboration
 
@@ -67,4 +73,4 @@ See my [public repositories](https://github.com/krahul70248?tab=repositories) an
 
 ---
 
-Open to software engineering and AI/ML internships, open-source collaboration and research-oriented projects.
+Thanks for visiting. I welcome constructive feedback on my projects and contributions.
