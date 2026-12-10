@@ -1,62 +1,47 @@
-# Hi, I'm Rahul Kumar
+# Rahul Kumar
 
-**Computer Science & Artificial Intelligence | IIIT Lucknow**
+**Computer Science & Artificial Intelligence · IIIT Lucknow**
 
-I build practical AI applications that connect machine learning, software engineering and real-world problems. My current interests include NLP, generative AI, retrieval-augmented generation (RAG), business intelligence and full-stack development.
+I build software that makes complex information easier to understand and use. My focus is applied AI, NLP, retrieval-augmented generation (RAG), full-stack engineering and dependable systems.
 
-[![Portfolio](https://img.shields.io/badge/Live_Project-BizPilot_AI-147B6D?style=flat-square)](https://bizpilot-ai.krahul70248.workers.dev/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rahul_Kumar-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/rahul-kumar-k70249/)
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [VidSense AI — live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [BizPilot AI — live](https://bizpilot-ai.krahul70248.workers.dev/)
 
-## Featured projects
+## Selected projects
 
-| Project | What it does | Technologies |
+| Project | Problem solved | Engineering |
 | --- | --- | --- |
-| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI) · [Live application](https://bizpilot-ai.krahul70248.workers.dev/) | Business operations, sales analytics, inventory, forecasting and AI-assisted decisions. | JavaScript, Cloudflare Workers, D1, Gemini, Auth0 |
-| [VidSense AI](https://github.com/krahul70248/Video-Q-A) | Video transcription, summarization and retrieval-augmented question answering. | Python, Whisper, BART, ChromaDB, Gemini |
-| [Blockchain exploration](https://github.com/krahul70248/Block_Chain) · [Additional experiments](https://github.com/krahul70248/Blockchain) | Blockchain learning and experiments. | Blockchain development |
-| [Edu CRM](https://github.com/krahul70248/edu-crm) | Exploration of the upstream IDURAR open-source ERP/CRM project. | MERN stack |
+| **[VidSense AI](https://github.com/krahul70248/Video-Q-A)** · [Try it](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) | Helps learners study videos and reading material at their own pace, in their preferred language. | Python, Whisper, multilingual embeddings, ChromaDB, Gemini, Streamlit, browser extension, PWA |
+| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** · [Try it](https://bizpilot-ai.krahul70248.workers.dev/) | Helps business owners understand sales, inventory and recorded transactions, and evaluate decisions. | JavaScript, Cloudflare Workers, D1, Gemini, Auth0, automated testing |
 
-### Project spotlight: BizPilot AI
+### VidSense AI — learning beyond video summaries
 
-[![BizPilot responsive tests](https://github.com/krahul70248/BizPilot-AI/actions/workflows/browser-responsive.yml/badge.svg?branch=main)](https://github.com/krahul70248/BizPilot-AI/actions/workflows/browser-responsive.yml?query=branch%3Amain)
+- Transcript-grounded Q&A with evidence, revision notes, practice quizzes and explanations from beginner to advanced.
+- Watch Companion for authorized subtitles with playback-position-aware evidence to avoid spoilers.
+- Local study tools, optional AI explanations and multilingual learning; browser/device and provider capabilities vary.
+- [Source and setup](https://github.com/krahul70248/Video-Q-A) · [Learning interface development](https://github.com/krahul70248/Video-Q-A/pull/23) · [Contribution guide](https://github.com/krahul70248/Video-Q-A/blob/main/CONTRIBUTING.md)
 
-[View automated build and test results](https://github.com/krahul70248/BizPilot-AI/actions)
+### BizPilot AI — business intelligence with accountable calculations
 
-Built to help business owners turn recorded transactions into useful decisions. The platform combines deterministic calculations with optional AI explanations, rather than treating generated text as financial truth.
+- Operations, analytics and scenario planning built around recorded data and deterministic calculations.
+- Optional AI explanations rather than treating generated text as financial truth.
+- [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Automated checks](https://github.com/krahul70248/BizPilot-AI/actions) · [Contribution guide](https://github.com/krahul70248/BizPilot-AI/blob/main/CONTRIBUTING.md)
 
-- [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6)
-- [Financial intelligence staging](https://github.com/krahul70248/BizPilot-AI/tree/proof-intelligence-staging) — isolated simulations and verification; distinct from production.
-- [Business owner guide](https://github.com/krahul70248/BizPilot-AI/blob/proof-intelligence-staging/v6/docs/getting-started-business-owner.md)
+## Engineering interests
 
-## Collaborate
+- **Applied AI:** Python, PyTorch, Hugging Face, NLP, semantic retrieval, RAG, Gemini.
+- **Software:** JavaScript, HTML/CSS, Node.js, REST APIs, SQL, Git.
+- **Infrastructure:** Cloudflare Workers, D1, Auth0, automated testing.
+- **Exploring:** Solidity, blockchain and reproducible ML experiments.
 
-Interested in AI, business intelligence or blockchain experiments? Start with a reproducible issue, documentation improvement or a tested fix.
+## Open-source collaboration
 
-- [BizPilot AI contribution guide](https://github.com/krahul70248/BizPilot-AI/blob/main/CONTRIBUTING.md) · [Report a bug](https://github.com/krahul70248/BizPilot-AI/issues/new?template=bug_report.md) · [Security policy](https://github.com/krahul70248/BizPilot-AI/security/policy)
-- [VidSense AI contribution guide](https://github.com/krahul70248/Video-Q-A/blob/main/CONTRIBUTING.md)
-- [Blockchain experiments](https://github.com/krahul70248/Blockchain/blob/main/CONTRIBUTING.md) · [Block_Chain](https://github.com/krahul70248/Block_Chain/blob/main/CONTRIBUTING.md)
+I value reproducible bug reports, focused fixes, regression tests, clear documentation and constructive code review. I am interested in contributing to developer tools, NLP libraries and reliable AI applications.
 
-## Technical interests and tools
+- [Blockchain experiments](https://github.com/krahul70248/Block_Chain) · [Additional experiments](https://github.com/krahul70248/Blockchain)
+- [Edu CRM](https://github.com/krahul70248/edu-crm) — exploration of the upstream IDURAR project; upstream ownership and licensing are retained.
 
-**AI and machine learning:** Python · PyTorch · Hugging Face · NLP · RAG · Gemini  
-**Software engineering:** JavaScript · HTML/CSS · REST APIs · SQL · Node.js · Git  
-**Infrastructure:** Cloudflare Workers · D1 · Auth0 · automated testing  
-**Exploring:** Solidity · blockchain · reproducible ML experiments
-
-## Currently learning
-
-- NLP models and language understanding
-- Reliable AI systems grounded in actual data
-- Full-stack engineering, testing and secure software design
-- Applied machine learning and business analytics
-
-## GitHub activity
-
-[View my public contributions, repositories and achievements](https://github.com/krahul70248)
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=krahul70248&show_icons=true&theme=transparent)
-![GitHub streak](https://streak-stats.demolab.com?user=krahul70248&theme=transparent)
+See my [public repositories](https://github.com/krahul70248?tab=repositories) and [contribution activity](https://github.com/krahul70248).
 
 ---
 
-Open to learning, collaboration and meaningful AI/software engineering projects.
+Open to software engineering and AI/ML internships, open-source collaboration and research-oriented projects.
