@@ -11,7 +11,7 @@ I build software that makes complex information easier to understand and use. My
 | Project | Problem solved | Engineering |
 | --- | --- | --- |
 | **[VidSense AI](https://github.com/krahul70248/VidSense-AI)** · [Try it](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) | Privacy-first multilingual learning platform spanning reading, video, speaking practice, knowledge discovery and study planning. | JavaScript, Python, RAG, Whisper, Gemini, browser AI, PWA, Chrome extension, Capacitor |
-| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** · [Try it](https://bizpilot-ai.krahul70248.workers.dev/) | Helps business owners understand sales, inventory and recorded transactions, and evaluate decisions. | JavaScript, Cloudflare Workers, D1, Gemini, Auth0, automated testing |
+| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** · [Try it](https://bizpilot-ai.krahul70248.workers.dev/) | Industry-adaptive business operating workspace for recorded sales, inventory, CRM, cash flow, decision simulation and AI-assisted planning. | JavaScript, Node.js, Cloudflare Workers, D1, Gemini, Auth0, CI |
 
 ### VidSense AI — universal multilingual learning platform
 
@@ -22,11 +22,18 @@ I build software that makes complex information easier to understand and use. My
 - Web/PWA, Chrome extension and native mobile release candidate; local-first tools with optional device or private-backend AI. Capabilities depend on device/browser support.
 - [Source and setup](https://github.com/krahul70248/VidSense-AI) · [Learning interface development](https://github.com/krahul70248/VidSense-AI/pull/23) · [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md)
 
-### BizPilot AI — business intelligence with accountable calculations
+### BizPilot AI — adaptive business operating platform
 
-- Operations, analytics and scenario planning built around recorded data and deterministic calculations.
-- Optional AI explanations rather than treating generated text as financial truth.
-- [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Automated checks](https://github.com/krahul70248/BizPilot-AI/actions) · [Contribution guide](https://github.com/krahul70248/BizPilot-AI/blob/main/CONTRIBUTING.md)
+I built BizPilot AI to help business owners turn everyday operational records into better decisions, rather than rely on disconnected spreadsheets or generic AI advice. The workspace adapts to business type and size, with a private, authenticated dashboard.
+
+- **Operations and analytics:** record sales, multi-line orders, stock receipts and adjustments; monitor revenue, gross profit, stock levels and purchase patterns over 7/30/90-day periods.
+- **Decision intelligence:** demand estimates, inventory recommendations, cash-flow projections, break-even calculations and a Scenario Lab / digital twin with explicit assumptions.
+- **Gemini Business Doctor and copilot:** consent-based explanations, daily briefings, invoice extraction, marketing drafts and proposed actions; owners review suggestions before acting.
+- **Business management:** CRM and follow-ups, branch profiles, role-limited team reports, commercial invoices, catalog and CSV exports, merchant-owned payment and accounting integration workflows.
+- **Engineering:** JavaScript and Node.js, Cloudflare Workers API, transactional D1 storage, Auth0 identity, tenant-scoped records, input validation, AI usage limits and regression testing.
+- **Quality evidence:** the documented December 2026 review covered 27 signed-in navigation destinations; five CI workflows passed on the documented verification commit. Live merchant settlement, external provider approval, independent security assessment and full recovery testing remain pending.
+
+[Live workspace](https://bizpilot-ai.krahul70248.workers.dev/) · [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification report](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [Automated checks](https://github.com/krahul70248/BizPilot-AI/actions)
 
 ## Engineering interests
 
