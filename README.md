@@ -10,7 +10,7 @@ I build software that makes complex information easier to understand and use. My
 
 | Project | Problem solved | Engineering |
 | --- | --- | --- |
-| **[VidSense AI](https://github.com/krahul70248/Video-Q-A)** · [Try it](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) | Privacy-first multilingual learning platform spanning reading, video, speaking practice, knowledge discovery and study planning. | JavaScript, Python, RAG, Whisper, Gemini, browser AI, PWA, Chrome extension, Capacitor |
+| **[VidSense AI](https://github.com/krahul70248/VidSense-AI)** · [Try it](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) | Privacy-first multilingual learning platform spanning reading, video, speaking practice, knowledge discovery and study planning. | JavaScript, Python, RAG, Whisper, Gemini, browser AI, PWA, Chrome extension, Capacitor |
 | **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** · [Try it](https://bizpilot-ai.krahul70248.workers.dev/) | Helps business owners understand sales, inventory and recorded transactions, and evaluate decisions. | JavaScript, Cloudflare Workers, D1, Gemini, Auth0, automated testing |
 
 ### VidSense AI — universal multilingual learning platform
@@ -20,7 +20,7 @@ I build software that makes complex information easier to understand and use. My
 - **Remember & Apply:** recall cards, spaced review and self-explanation.
 - **Knowledge Hub, Discover Your Potential, Path Studio and Ask Freely:** resource discovery, curiosity-driven questions, practice milestones and learning-path exploration.
 - Web/PWA, Chrome extension and native mobile release candidate; local-first tools with optional device or private-backend AI. Capabilities depend on device/browser support.
-- [Source and setup](https://github.com/krahul70248/Video-Q-A) · [Learning interface development](https://github.com/krahul70248/Video-Q-A/pull/23) · [Contribution guide](https://github.com/krahul70248/Video-Q-A/blob/main/CONTRIBUTING.md)
+- [Source and setup](https://github.com/krahul70248/VidSense-AI) · [Learning interface development](https://github.com/krahul70248/VidSense-AI/pull/23) · [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md)
 
 ### BizPilot AI — business intelligence with accountable calculations
 
