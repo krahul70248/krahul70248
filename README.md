@@ -33,6 +33,16 @@ I build software that makes complex information easier to understand and use. My
 - **Infrastructure:** Cloudflare Workers, D1, Auth0, automated testing.
 - **Exploring:** Solidity, blockchain and reproducible ML experiments.
 
+## Open-source contributions
+
+| Upstream project | Contribution | Status |
+| --- | --- | --- |
+| [aftercheck](https://github.com/imssurya/aftercheck/pull/16) | Telegram notification integration with input validation, escaping, token redaction and regression coverage | Merged |
+| [TharOS](https://github.com/tharushaudana/TharOS/pull/5) | Regression coverage for schedule parsing, month-end and leap-year handling, and memory safety | Merged |
+| [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open for review |
+
+These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
+
 ## Open-source collaboration
 
 I value reproducible bug reports, focused fixes, regression tests, clear documentation and constructive code review. I am interested in contributing to developer tools, NLP libraries and reliable AI applications.
