@@ -6,7 +6,7 @@ I build AI-enabled software and reliable web products, from business workspaces 
 
 **Open to software engineering, AI/ML, Web3 and open-source internship opportunities.**
 
-**[Live engineering portfolio](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/)** · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions)
+**[Live engineering portfolio](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/)** · **[Download SDE resume (PDF)](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions)
 
 ## Selected projects
 
