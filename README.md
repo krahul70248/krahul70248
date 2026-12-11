@@ -14,10 +14,10 @@ Four products spanning commerce, AI learning, business operations and decision i
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
-| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises-kunauli.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
+| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
-| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
+| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
+| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
 
 ### Engineering evidence
 
@@ -81,3 +81,7 @@ Additional learning projects: [Blockchain coursework](https://github.com/krahul7
 Interested in building reliable AI products, developer tools and practical software with thoughtful teams.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Browse my repositories](https://github.com/krahul70248?tab=repositories)
+
+### Independent portfolio hosting
+
+All four public entry URLs are hosted on Cloudflare Workers and linked to their GitHub repositories. BizPilot uses its existing independent authenticated deployment; VidSense serves its local-mode web workspace; Decision Compass serves its scoring and optional advice Worker; Diksha's public gateway preserves the original live database and protected owner dashboard. The original Sites URLs remain available. Hosting smoke tests do not imply Google indexing, full payment/courier activation, or every optional AI feature.
