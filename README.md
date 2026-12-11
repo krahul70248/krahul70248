@@ -23,6 +23,8 @@ I build useful AI-enabled software, from private business workspaces to multilin
 - **VidSense AI:** JavaScript/Python learning workspace with optional local AI and transcript-grounded tutoring, PWA and Chrome extension, and native mobile release candidate. [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md) · [Offline regression CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48625109547).
 - **Recent reliability work (merged in my repositories):** [VidSense AI input validation](https://github.com/krahul70248/VidSense-AI/pull/25) prevents blank questions and subtitle evidence from consuming AI quota; [offline regression CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644513) and [browser/extension/mobile CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644529) passed after merge. [Google quota-monitoring CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) prevents malformed-row crashes, replaces an obsolete cloud-dependent test with offline formatter coverage and removes a duplicate Maven dependency; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed all eight tests and built the JAR. Merged in my fork only, not upstream Google; live BigQuery integration not tested.
 
+- **BizPilot invoice extraction:** [Merged validation fix](https://github.com/krahul70248/BizPilot-AI/pull/15) rejects impossible dates and out-of-range extracted amounts without replacing unknown values with guesses. [Full v6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765793878) passed with mocked-provider regression cases.
+
 ## Technical focus
 
 | Area | Technologies and interests |
