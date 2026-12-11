@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import { pipeline,env } from '@huggingface/transformers';
+import {createFreeGenerator,generateAdvice,MODEL} from '../public/free-model.js';
+env.allowLocalModels=false;
+const generator=await createFreeGenerator(pipeline,'cpu');
+const answer=await generateAdvice(generator,'Choose between A (9/10 affordability) and B (6/10 affordability). Affordability has 100% weight. Explain the result briefly.');
+assert(answer.trim().length>10);
+console.log('REAL INFERENCE COMPLETE:',MODEL);
+console.log('Generated text:',answer);
+await generator.dispose?.();
