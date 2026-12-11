@@ -57,6 +57,10 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Additional verified work in my forks
 
+- [DeepSeek-VL2 helper integration](https://github.com/krahul70248/DeepSeek-VL2/commit/ccec9e66e848fccbcee7c6b6ef9996c7f33a3484) — integrated four submitted helper fixes plus stop-criteria isolation and HTML attribute escaping in my fork; [17 regression tests in CI](https://github.com/krahul70248/DeepSeek-VL2/actions/runs/48804476957) passed. Upstream PRs remain open; full model inference was not tested.
+- [Aftercheck date validation](https://github.com/krahul70248/aftercheck/commit/a8113eac8788eee0758ea8376a25a5088fb6cb85) — reject impossible dates and unsafe duration sizes; 11 targeted local assertions passed; full CI verification pending.
+- [TharOS environment handling](https://github.com/krahul70248/TharOS/commit/51d5d0b3f9b4639e0dc5f934502f0d6343b1645c) — environment-only configuration and explicit overrides; [Windows core CI](https://github.com/krahul70248/TharOS/actions/runs/48802857416) passed.
+
 - [Aftercheck HTTP response handling and redaction](https://github.com/krahul70248/aftercheck/pull/1) — merged in my fork; 271 local tests passed.
 - [Google quota CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) — merged in my fork only; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed. Live BigQuery integration not tested.
 - [Google daily quota isolation](https://github.com/krahul70248/quota-monitoring-solution/tree/fix/daily-quota-isolation) — isolated Java regression reproduced cross-metric usage contamination and passed after correction; full Maven/Cloud integration pending.
@@ -67,7 +71,7 @@ I prefer small, reviewable changes backed by reproducible examples and regressio
 
 Recent Web3 engineering work (AI-assisted, merged in my coursework repository): [uint256 wallet input validation](https://github.com/krahul70248/Block_Chain/pull/2) and [network/deployment checks](https://github.com/krahul70248/Block_Chain/pull/3). [CI](https://github.com/krahul70248/Block_Chain/actions/runs/48776359596) passed Solidity tests, 19 frontend unit tests, lint and production build. Live wallet testing is pending; this is not an audited production financial application.
 
-Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) (upstream ownership and licensing retained).
+Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) ([wallet and storage CI](https://github.com/krahul70248/Blockchain/actions/runs/48804634303)) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) ([mocked authentication regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48803197715); upstream ownership and licensing retained).
 
 ## Get in touch
 
