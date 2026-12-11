@@ -14,7 +14,7 @@ I build useful AI-enabled software, from private business workspaces to multilin
 | --- | --- | --- |
 | **VidSense AI** | Privacy-first multilingual learning: video and text study, speaking practice, recall and knowledge discovery. | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) |
 | **BizPilot AI** | Business operations, inventory, sales analytics, scenarios and optional AI-assisted planning. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Dedicated source repository](https://github.com/krahul70248/Decision-Compass) · [Real inference CI](https://github.com/krahul70248/krahul70248/actions/runs/48766916672) |
+| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Dedicated source repository](https://github.com/krahul70248/Decision-Compass) · [Real inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48767889317) |
 
 ### Engineering evidence
 
