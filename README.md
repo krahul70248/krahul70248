@@ -56,6 +56,7 @@ Four products spanning commerce, AI learning, business operations and decision i
 | [DeepSeek-VL2 #160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) | Fix extreme-aspect-ratio image preview crashes and JPEG data URI MIME type; add Pillow regression tests | Open for review |
 | [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
 | [DeepSeek-VL2 #162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; five focused regression tests passed | Open for review; full inference pending |
+| [DeepSeek-VL2 #163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) | Propagate generation-thread errors so streaming can terminate; four focused tests passed with the pinned streamer | Open for review; full GPU/model testing pending |
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
