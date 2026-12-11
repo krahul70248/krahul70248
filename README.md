@@ -4,7 +4,7 @@
 
 I build useful AI-enabled software, from private business workspaces to multilingual learning tools and interactive decision systems. I am especially interested in backend engineering, applied AI, developer tools and systems that can be tested, understood and improved.
 
-**Open to software engineering, AI/ML and open-source internship opportunities.**
+**Open to software engineering, AI/ML, Web3 and open-source internship opportunities.**
 
 [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions)
 
@@ -32,6 +32,7 @@ I build useful AI-enabled software, from private business workspaces to multilin
 | Applied AI | Python, NLP, RAG, Hugging Face, model inference, evaluation |
 | Backend & data | Node.js, REST APIs, SQL, Cloudflare Workers, D1, Auth0 |
 | Product engineering | JavaScript, HTML/CSS, browser APIs, accessibility, local-first design |
+| Web3 (coursework) | Solidity, Foundry, ethers.js, Ethereum wallet integration and regression testing |
 | Reliability | Git, CI, regression tests, input validation, privacy boundaries, reproducible bug reports |
 
 ## Open-source contributions
@@ -55,6 +56,8 @@ The externally owned pinned repositories are projects I have contributed to, not
 ## How I work
 
 I prefer small, reviewable changes backed by reproducible examples and regression tests. I use AI assistance where useful, verify results, document limitations and welcome constructive review.
+
+Recent Web3 engineering work (AI-assisted, merged in my coursework repository): [uint256 wallet input validation](https://github.com/krahul70248/Block_Chain/pull/2) and [network/deployment checks](https://github.com/krahul70248/Block_Chain/pull/3). [CI](https://github.com/krahul70248/Block_Chain/actions/runs/48776359596) passed Solidity tests, 19 frontend unit tests, lint and production build. Live wallet testing is pending; this is not an audited production financial application.
 
 Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) (upstream ownership and licensing retained).
 
