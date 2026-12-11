@@ -56,7 +56,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 I prefer small, reviewable changes backed by reproducible examples and regression tests. I use AI assistance where useful, verify results, document limitations and welcome constructive review.
 
-Additional learning projects: [Blockchain experiments](https://github.com/krahul70248/Block_Chain) · [Blockchain](https://github.com/krahul70248/Blockchain) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) (upstream ownership and licensing retained).
+Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) (upstream ownership and licensing retained).
 
 ## Get in touch
 
