@@ -2,53 +2,38 @@
 
 **Computer Science & Artificial Intelligence · IIIT Lucknow**
 
-I am a Computer Science & AI student building learning tools and business software. I enjoy solving practical engineering problems in applied AI, NLP, retrieval-augmented generation (RAG), full-stack development and reliable systems.
+I build useful AI-enabled software, from private business workspaces to multilingual learning tools and interactive decision systems. I am especially interested in backend engineering, applied AI, developer tools and systems that can be tested, understood and improved.
 
-**Open to software engineering and AI/ML internships and research-oriented open-source collaboration.**
+**Open to software engineering, AI/ML and open-source internship opportunities.**
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [VidSense AI — live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [BizPilot AI — live](https://bizpilot-ai.krahul70248.workers.dev/)
-
-[Projects](#selected-projects) · [Engineering interests](#engineering-interests) · [Open-source contributions](#open-source-contributions)
-
-**Contribution highlights:** two verified merged upstream PRs ([aftercheck #16](https://github.com/imssurya/aftercheck/pull/16), [TharOS #5](https://github.com/tharushaudana/TharOS/pull/5)). Additional proposed fixes in Google and DeepSeek are listed below with their review status.
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions)
 
 ## Selected projects
 
-| Project | Problem solved | Engineering |
+| Project | What it does | Explore |
 | --- | --- | --- |
-| **[VidSense AI](https://github.com/krahul70248/VidSense-AI)** · [Try it](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) | Privacy-first multilingual learning platform spanning reading, video, speaking practice, knowledge discovery and study planning. | JavaScript, Python, RAG, Whisper, Gemini, browser AI, PWA, Chrome extension, Capacitor |
-| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** · [Try it](https://bizpilot-ai.krahul70248.workers.dev/) | Industry-adaptive business operating workspace for recorded sales, inventory, CRM, cash flow, decision simulation and AI-assisted planning. | JavaScript, Node.js, Cloudflare Workers, D1, Gemini, Auth0, CI |
+| **VidSense AI** | Privacy-first multilingual learning: video and text study, speaking practice, recall and knowledge discovery. | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) |
+| **BizPilot AI** | Business operations, inventory, sales analytics, scenarios and optional AI-assisted planning. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
+| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Source branch](https://github.com/krahul70248/krahul70248/tree/decision-compass) · [Real inference CI](https://github.com/krahul70248/krahul70248/actions/runs/48760224202) |
 
-### VidSense AI — universal multilingual learning platform
+### Engineering evidence
 
-- **Read & Learn and Watch Companion:** passage-level reading, listening, playback-aware subtitle evidence, and optional transcript-grounded AI tutoring.
-- **Language Lab and Speaking Classroom:** language discovery, supported device translation and conversation practice.
-- **Remember & Apply:** recall cards, spaced review and self-explanation.
-- **Knowledge Hub, Discover Your Potential, Path Studio and Ask Freely:** resource discovery, curiosity-driven questions, practice milestones and learning-path exploration.
-- Web/PWA, Chrome extension and native mobile release candidate; local-first tools with optional device or private-backend AI. Capabilities depend on device/browser support.
-- [Source and setup](https://github.com/krahul70248/VidSense-AI) · [Learning interface development](https://github.com/krahul70248/VidSense-AI/pull/23) · [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md)
+- **Decision Compass:** deterministic scoring and sensitivity engine, accessible controls, CSV export with spreadsheet-formula protection, and an optional browser-local Qwen model. GitHub Actions executed actual Qwen2.5-0.5B inference and checked the sample comparison. Browser inference remains device-dependent; AI commentary is distinct from computed results.
+- **BizPilot AI:** Cloudflare Workers, D1, Auth0, business-scoped data and consent-based Gemini integration. Documented controlled testing includes 27 signed-in navigation destinations, 100 synthetic business scenarios and local data recovery tests. This is not independent production-scale validation; payment settlement and external security assessment remain separate launch gates.
+- **VidSense AI:** JavaScript/Python learning workspace with optional local AI and transcript-grounded tutoring, PWA and Chrome extension, and native mobile release candidate. [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md).
 
-### BizPilot AI — adaptive business operating platform
+## Technical focus
 
-I built BizPilot AI to help business owners turn everyday operational records into better decisions, rather than rely on disconnected spreadsheets or generic AI advice. The workspace adapts to business type and size, with a private, authenticated dashboard.
-
-- **Operations and analytics:** record sales, multi-line orders, stock receipts and adjustments; monitor revenue, gross profit, stock levels and purchase patterns over 7/30/90-day periods.
-- **Decision intelligence:** demand estimates, inventory recommendations, cash-flow projections, break-even calculations and a Scenario Lab / digital twin with explicit assumptions.
-- **Gemini Business Doctor and copilot:** consent-based explanations, daily briefings, invoice extraction, marketing drafts and proposed actions; owners review suggestions before acting.
-- **Business management:** CRM and follow-ups, branch profiles, role-limited team reports, commercial invoices, catalog and CSV exports, merchant-owned payment and accounting integration workflows.
-- **Engineering:** JavaScript and Node.js, Cloudflare Workers API, transactional D1 storage, Auth0 identity, tenant-scoped records, input validation, AI usage limits and regression testing.
-- **Quality evidence:** December 2026 verification covered 27 signed-in navigation destinations, 100 synthetic business scenarios across 10 profiles and 9 industries, and 500 concurrent synthetic workspaces. Local recovery testing used one million synthetic transactions with 100/100 tenant datasets restored. These are controlled tests, not real customer or production-scale results. Live merchant settlement, independent security assessment and production-scale validation remain pending.
-
-[Live workspace](https://bizpilot-ai.krahul70248.workers.dev/) · [Implementation guide](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification report](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [Automated checks](https://github.com/krahul70248/BizPilot-AI/actions)
-
-## Engineering interests
-
-- **Applied AI:** Python, PyTorch, Hugging Face, NLP, semantic retrieval, RAG, Gemini.
-- **Software:** JavaScript, HTML/CSS, Node.js, REST APIs, SQL, Git.
-- **Infrastructure:** Cloudflare Workers, D1, Auth0, automated testing.
-- **Exploring:** Solidity, blockchain and reproducible ML experiments.
+| Area | Technologies and interests |
+| --- | --- |
+| Applied AI | Python, NLP, RAG, Hugging Face, model inference, evaluation |
+| Backend & data | Node.js, REST APIs, SQL, Cloudflare Workers, D1, Auth0 |
+| Product engineering | JavaScript, HTML/CSS, browser APIs, accessibility, local-first design |
+| Reliability | Git, CI, regression tests, input validation, privacy boundaries, reproducible bug reports |
 
 ## Open-source contributions
+
+**Verified merged PRs:** Telegram notifications in aftercheck and regression/memory-safety coverage in TharOS. Open and draft submissions are not merged achievements.
 
 | Upstream project | Contribution | Status |
 | --- | --- | --- |
@@ -63,15 +48,15 @@ I built BizPilot AI to help business owners turn everyday operational records in
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
-## Open-source collaboration
 
-I value reproducible bug reports, focused fixes, regression tests, clear documentation and constructive code review. I am interested in contributing to developer tools, NLP libraries and reliable AI applications.
+## How I work
 
-- [Blockchain experiments](https://github.com/krahul70248/Block_Chain) · [Additional experiments](https://github.com/krahul70248/Blockchain)
-- [Edu CRM](https://github.com/krahul70248/edu-crm) — exploration of the upstream IDURAR project; upstream ownership and licensing are retained.
+I prefer small, reviewable changes backed by reproducible examples and regression tests. I use AI assistance where useful, verify results, document limitations and welcome constructive review.
 
-See my [public repositories](https://github.com/krahul70248?tab=repositories) and [contribution activity](https://github.com/krahul70248).
+Additional learning projects: [Blockchain experiments](https://github.com/krahul70248/Block_Chain) · [Blockchain](https://github.com/krahul70248/Blockchain) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) (upstream ownership and licensing retained).
 
----
+## Get in touch
 
-Thanks for visiting. I welcome constructive feedback on my projects and contributions.
+Interested in building reliable AI products, developer tools and practical software with thoughtful teams.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Browse my repositories](https://github.com/krahul70248?tab=repositories)
