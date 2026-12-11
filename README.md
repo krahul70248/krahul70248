@@ -14,3 +14,5 @@ Created by Rahul Kumar, Founder and Creator of Decision Compass.
 https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site
 
 This source is hosted on the dedicated decision-compass branch; the profile repository main branch is unchanged. The hosting manifest contains a placeholder for your own deployment target. Tests use mocked provider responses; real inference requires a compatible local model or a valid API credential.
+
+Regression coverage: `node scripts/advisor-regression.mjs` verifies AI commentary and mathematical report remain bound to the original input snapshot even if scores change while inference runs.
