@@ -2,7 +2,7 @@
 
 **Computer Science & Artificial Intelligence · IIIT Lucknow**
 
-I build useful AI-enabled software, from private business workspaces to multilingual learning tools and interactive decision systems. I am especially interested in backend engineering, applied AI, developer tools and systems that can be tested, understood and improved.
+I build AI-enabled software and reliable web products, from business workspaces and commerce systems to multilingual learning tools and interactive decision systems. I am especially interested in backend engineering, applied AI, developer tools and systems that can be tested, understood and improved.
 
 **Open to software engineering, AI/ML, Web3 and open-source internship opportunities.**
 
@@ -10,20 +10,21 @@ I build useful AI-enabled software, from private business workspaces to multilin
 
 ## Selected projects
 
-| Project | What it does | Explore |
+Four products spanning commerce, AI learning, business operations and decision intelligence. Each links to the source and available engineering evidence.
+
+| Project | Product and engineering focus | Explore |
 | --- | --- | --- |
-| **VidSense AI** | Privacy-first multilingual learning: video and text study, speaking practice, recall and knowledge discovery. | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) |
-| **BizPilot AI** | Business operations, inventory, sales analytics, scenarios and optional AI-assisted planning. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Dedicated source repository](https://github.com/krahul70248/Decision-Compass) · [Real inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48767889317) |
+| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises-kunauli.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) |
+| **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
+| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644513) |
+| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48767889317) |
 
 ### Engineering evidence
 
-- **Decision Compass:** deterministic scoring and sensitivity engine, accessible controls, CSV export with spreadsheet-formula protection, and an optional browser-local Qwen model. GitHub Actions executed actual Qwen2.5-0.5B inference on two comparisons with changing leaders and checked that the response mentioned the supplied scores. This does not validate every generated explanation. Browser inference remains device-dependent; AI commentary is distinct from computed results.
-- **BizPilot AI:** Cloudflare Workers, D1, Auth0, business-scoped data and consent-based Gemini integration. Documented controlled testing includes 27 signed-in navigation destinations, 100 synthetic business scenarios and local data recovery tests. This is not independent production-scale validation; payment settlement and external security assessment remain separate launch gates.
-- **VidSense AI:** JavaScript/Python learning workspace with optional local AI and transcript-grounded tutoring, PWA and Chrome extension, and native mobile release candidate. [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md) · [Offline regression CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48625109547).
-- **Recent reliability work (merged in my repositories):** [VidSense AI input validation](https://github.com/krahul70248/VidSense-AI/pull/25) prevents blank questions and subtitle evidence from consuming AI quota; [offline regression CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644513) and [browser/extension/mobile CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644529) passed after merge. [Google quota-monitoring CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) prevents malformed-row crashes, replaces an obsolete cloud-dependent test with offline formatter coverage and removes a duplicate Maven dependency; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed all eight tests and built the JAR. Merged in my fork only, not upstream Google; live BigQuery integration not tested.
-
-- **BizPilot invoice extraction:** [Merged validation fix](https://github.com/krahul70248/BizPilot-AI/pull/15) rejects impossible dates and out-of-range extracted amounts without replacing unknown values with guesses. [Full post-merge v6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765894243) and [responsive browser CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765894234) passed; production Cloudflare deployment confirmed, [backend readiness](https://bizpilot-ai.krahul70248.workers.dev/api/health) returned OK. Provider regression tests used mocks.
+- **Diksha Enterprises:** documented isolated simulation of 1,000 shoppers across 17 city/state scenarios; 8,050/8,050 request assertions passed, including 1,000 matching checkout retries and 1,000 unique orders. Tests use the Worker with an in-memory SQLite adapter, not production customers. Payment processing and courier integration are not enabled, and catalog reference prices are illustrative.
+- **BizPilot AI:** Workers, D1, Auth0 and consent-based Gemini integration. Controlled testing covered 27 signed-in navigation destinations and 100 synthetic scenarios. [Invoice validation fix](https://github.com/krahul70248/BizPilot-AI/pull/15) and [post-merge CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765894243); payment settlement and independent security assessment remain separate launch gates.
+- **VidSense AI:** JavaScript/Python learning workspace, PWA, Chrome extension and mobile release candidate. [Merged input validation](https://github.com/krahul70248/VidSense-AI/pull/25) and [browser/extension/mobile CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48764644529). 
+- **Decision Compass:** deterministic scoring, accessible controls and CSV formula protection; CI ran actual Qwen2.5-0.5B inference on two comparisons. Browser inference remains device-dependent, and generated commentary is separate from computed rankings.
 
 ## Technical focus
 
@@ -37,11 +38,12 @@ I build useful AI-enabled software, from private business workspaces to multilin
 
 ## Open-source contributions
 
-**Verified merged PRs:** Telegram notifications in aftercheck and regression/memory-safety coverage in TharOS. Open and draft submissions are not merged achievements.
+**Verified upstream merges:** Aftercheck Telegram notifications, Sentry pagination correctness, and TharOS regression coverage. Open and draft submissions are listed separately from merged work.
 
 | Upstream project | Contribution | Status |
 | --- | --- | --- |
 | [aftercheck](https://github.com/imssurya/aftercheck/pull/16) | Telegram notification integration with input validation, escaping, token redaction and regression coverage | Merged |
+| [aftercheck #17](https://github.com/imssurya/aftercheck/pull/17) | Reject incomplete Sentry issue counts at pagination limit to prevent misleading monitoring results | Merged; CI passed |
 | [TharOS](https://github.com/tharushaudana/TharOS/pull/5) | Regression coverage for schedule parsing, month-end and leap-year handling, and memory safety | Merged |
 | [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open for review |
 | [Google quota-monitoring-solution #105](https://github.com/google/quota-monitoring-solution/pull/105) | Validate quota thresholds before scanning with Java regression tests and Terraform validation | Ready for review upstream; CLA and maintainer checks pending; [Java 11 Maven CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48766162340); no live GCP scan |
@@ -52,6 +54,12 @@ I build useful AI-enabled software, from private business workspaces to multilin
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
+
+### Additional verified work in my forks
+
+- [Aftercheck HTTP response handling and redaction](https://github.com/krahul70248/aftercheck/pull/1) — merged in my fork; 271 local tests passed.
+- [Google quota CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) — merged in my fork only; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed. Live BigQuery integration not tested.
+- [Google daily quota isolation](https://github.com/krahul70248/quota-monitoring-solution/tree/fix/daily-quota-isolation) — isolated Java regression reproduced cross-metric usage contamination and passed after correction; full Maven/Cloud integration pending.
 
 ## How I work
 
