@@ -14,13 +14,14 @@ I build useful AI-enabled software, from private business workspaces to multilin
 | --- | --- | --- |
 | **VidSense AI** | Privacy-first multilingual learning: video and text study, speaking practice, recall and knowledge discovery. | [Live](https://vidsense-ai-learning-rahul.rahul-kumar-5568.chatgpt.site/) · [Source](https://github.com/krahul70248/VidSense-AI) |
 | **BizPilot AI** | Business operations, inventory, sales analytics, scenarios and optional AI-assisted planning. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Source branch](https://github.com/krahul70248/krahul70248/tree/decision-compass) · [Real inference CI](https://github.com/krahul70248/krahul70248/actions/runs/48760224202) |
+| **Decision Compass** | 3D decision graph, weighted comparison, sensitivity analysis, local data and free open-weight AI commentary. | [Live](https://decision-compass-9wa83w.rahul-kumar-5568.chatgpt.site) · [Source branch](https://github.com/krahul70248/krahul70248/tree/decision-compass) · [Real inference CI](https://github.com/krahul70248/krahul70248/actions/runs/48761701750) |
 
 ### Engineering evidence
 
 - **Decision Compass:** deterministic scoring and sensitivity engine, accessible controls, CSV export with spreadsheet-formula protection, and an optional browser-local Qwen model. GitHub Actions executed actual Qwen2.5-0.5B inference and checked the sample comparison. Browser inference remains device-dependent; AI commentary is distinct from computed results.
 - **BizPilot AI:** Cloudflare Workers, D1, Auth0, business-scoped data and consent-based Gemini integration. Documented controlled testing includes 27 signed-in navigation destinations, 100 synthetic business scenarios and local data recovery tests. This is not independent production-scale validation; payment settlement and external security assessment remain separate launch gates.
-- **VidSense AI:** JavaScript/Python learning workspace with optional local AI and transcript-grounded tutoring, PWA and Chrome extension, and native mobile release candidate. [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md).
+- **VidSense AI:** JavaScript/Python learning workspace with optional local AI and transcript-grounded tutoring, PWA and Chrome extension, and native mobile release candidate. [Contribution guide](https://github.com/krahul70248/VidSense-AI/blob/main/CONTRIBUTING.md) · [Offline regression CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48625109547).
+- **Recent reliability work (in review):** [VidSense AI input validation](https://github.com/krahul70248/VidSense-AI/pull/25) rejects blank questions and subtitle evidence before invoking the provider; five targeted API tests passed with mocked provider. [Google quota-monitoring CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) prevents malformed-row crashes; five standalone Java regression methods passed. The latter is a draft in my fork, not an upstream submission; full Maven build pending.
 
 ## Technical focus
 
@@ -46,7 +47,7 @@ I build useful AI-enabled software, from private business workspaces to multilin
 | [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
 | [DeepSeek-VL2 #162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; five focused regression tests passed | Open for review; full inference pending |
 
-The externally owned pinned repositories are projects I have contributed to, not projects I own. These are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
+The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
 
 ## How I work
