@@ -1,5 +1,5 @@
 /* On-device open-weight inference, isolated from the page and API-key field. */
-export const MODEL='onnx-community/SmolLM2-135M-Instruct-ONNX-MHA';
+export const MODEL='onnx-community/Qwen2.5-0.5B-Instruct';
 export const VERSION='4.3.2';
 export async function createFreeGenerator(pipeline,device='wasm',progress_callback=()=>{}){
  return pipeline('text-generation',MODEL,{device,dtype:'q4',progress_callback});
