@@ -12,7 +12,7 @@ I build AI-enabled software and reliable web products, from business workspaces 
 
 ## Selected projects
 
-Four products spanning commerce, AI learning, business operations and decision intelligence. Each links to the source and available engineering evidence.
+Four independent products spanning commerce, AI learning, business operations and decision intelligence, plus a collaborative academic project at IIIT Lucknow. Source and engineering evidence are linked where available.
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
@@ -20,6 +20,12 @@ Four products spanning commerce, AI learning, business operations and decision i
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
 | **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
 | **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
+
+| **Vigilens** (B.Tech team project) | Community issue reporting and resolution platform; community membership controls, photo/video evidence, voting, moderation, status tracking and resolution feedback | [Live application](https://vigilens-inky.vercel.app/) · Team source repository not yet linked |
+
+### Academic project — Vigilens
+
+Developed as a collaborative B.Tech project at IIIT Lucknow (December 2026) under the supervision of Dr. Rahul Kumar Verma. Vigilens connects community members and administrators through structured issue reporting, prioritization and resolution workflows. The live application demonstrates the project functionality; this profile entry does not claim sole authorship or verified production adoption.
 
 ### Engineering evidence
 
