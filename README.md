@@ -16,15 +16,26 @@ Four independent products spanning commerce, AI learning, business operations an
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
+| **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) |
 | **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
 | **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
 | **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
-| **Vigilens** (B.Tech team project) | Community issue reporting and resolution platform; community membership controls, photo/video evidence, voting, moderation, status tracking and resolution feedback | [Live application](https://vigilens-inky.vercel.app/) · Team source repository not yet linked |
 
-### Academic project — Vigilens
 
-Developed as a collaborative B.Tech project at IIIT Lucknow (December 2026) under the supervision of Dr. Rahul Kumar Verma. Vigilens connects community members and administrators through structured issue reporting, prioritization and resolution workflows. The live application demonstrates the project functionality; this profile entry does not claim sole authorship or verified production adoption.
+### Vigilens — Community Issue Management Platform
+
+**B.Tech Capstone Project · IIIT Lucknow · December 2026**
+
+I developed Vigilens with my college team to help communities report everyday problems, prioritize them collaboratively and track their resolution in one place. The project connects residents or students with community administrators through a structured, transparent workflow.
+
+- **Community management:** configurable membership, invitations, approval workflows and community-level access controls.
+- **Issue reporting:** descriptions, geolocation, photo/video evidence, severity voting and duplicate handling.
+- **Resolution workflows:** administrator moderation, status history, progress tracking, feedback and reopening.
+- **Full-stack architecture:** Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL (Neon), Better Auth, Cloudinary, Leaflet and Vercel.
+
+**[Explore Vigilens live](https://vigilens-inky.vercel.app/)** · Developed with my B.Tech project team under the guidance of Dr. Rahul Kumar Verma. The original team source repository is not yet linked.
+
 
 ### Engineering evidence
 
