@@ -17,11 +17,11 @@ Four independent products spanning commerce, AI learning, business operations an
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
 | **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) · [Verification](docs/vigilens/verification.md) · [Load-test harness](docs/vigilens/local-load-test.mjs) |
-| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
+| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48979870807) |
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
+| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48979834256) |
 | **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48979258791) |
-| **Edu CRM** — educational adaptation | IDURAR-based MERN CRM/ERP; tested request validation, pagination, search and authentication improvements; upstream AGPL-3.0 retained | [Source](https://github.com/krahul70248/edu-crm) · [23 regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48978943287) |
+| **Edu CRM** — educational adaptation | IDURAR-based MERN CRM/ERP; tested request validation, pagination, search and authentication improvements; upstream AGPL-3.0 retained | [Source](https://github.com/krahul70248/edu-crm) · [27 regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48979859853) |
 
 
 ### Vigilens — Community Issue Management Platform
@@ -41,6 +41,11 @@ I developed Vigilens with my college team to help communities report everyday pr
 ### Engineering evidence
 
 **Latest verified main-branch improvements (12 December 2026):**
+
+- [VidSense video and subtitle parsing](https://github.com/krahul70248/VidSense-AI/commit/97ea196281527ec744cfadee2e8dc29dfc2a9f7c) — reject ambiguous video IDs, return empty results for nonpositive limits, preserve valid WebVTT cue identifiers; 27/27 offline tests passed and [main CI passed](https://github.com/krahul70248/VidSense-AI/actions/runs/48979834256).
+- [Edu CRM authentication](https://github.com/krahul70248/edu-crm/commit/9de6c9f588c00334e95a39d02fbb6ecfe99df94e) — validate Bearer credentials, handle missing account/password records and await authentication; all 27 request/auth regressions passed locally and [in main CI](https://github.com/krahul70248/edu-crm/actions/runs/48979859853).
+- [BizPilot Python backend](https://github.com/krahul70248/BizPilot-AI/commit/a9592e37d0f5126f7cef198086f29a1571f0f51e) — correct budget rounding and close SQLite connections; all six API and one JS test passed locally; [backend CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48979847907) and v3–v6 checks passed. The Python fix is not a production Worker deployment.
+- [Diksha inventory images](https://github.com/krahul70248/Diksha-Enterprises/commit/92e460462352ce36edf6610f203de714d72488fc) — reject malformed Base64 before inventory writes and return 404 for corrupt stored images; local store suite and [main CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48979870807) passed using test fixtures. Production inventory deployment is not verified.
 
 - [Edu CRM request handling](https://github.com/krahul70248/edu-crm/commit/f3a96a31e794feb507178678f7ffb70a5939d74f) — literal search, correct URL encoding, bounded pagination, deleted-record filtering and invalid-query rejection; 23/23 dependency-free regression tests passed locally and [in CI](https://github.com/krahul70248/edu-crm/actions/runs/48978943287). Synthetic mocks, not a live MongoDB test.
 - [Decision Compass network and API regression fixes](https://github.com/krahul70248/Decision-Compass/commit/290a839a6e3f29d902c8b52e2e18d033810e3d4d) — separate criterion/alternative identities in filtering, edge selection and focus; correct JSON media-type validation. Local regression suite passed; [current CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48979258791).
@@ -99,7 +104,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These were prepared as review-branch commits, not upstream merges.** The two Decision Compass fixes now integrated into main are linked in the latest improvements above; deployment status is tracked separately.
+Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These were prepared as review-branch commits, not upstream merges.** The two Decision Compass fixes and the VidSense, Edu CRM, BizPilot Python backend and Diksha inventory fixes have now been integrated into their respective main branches and are linked above. Deployment status is tracked separately.
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
