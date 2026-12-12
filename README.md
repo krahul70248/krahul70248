@@ -89,7 +89,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Twenty-seven verified review branches containing twenty-eight tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -121,6 +121,7 @@ Twenty-seven verified review branches containing twenty-eight tested fix commits
 | [Python distro (Linux)](https://github.com/krahul70248/distro/commit/3c0dbb98d34483995fc3cc627cd236530491a3fa) | Preserve the normal distro name when pretty name sources are unavailable and join version without leading whitespace. | 290 local tests passed. |
 | [PyPA pip-audit (defensive tooling)](https://github.com/krahul70248/pip-audit/commit/d373f47eb13c64d054a1a65b773f44b07a8c464f) | Clean up temporary cache files after failed writes without replacing the previous entry. | 29 focused offline cache, utility and format tests passed; no live vulnerability-service calls. |
 | [AboutCode commoncode](https://github.com/krahul70248/commoncode/commit/64044e4abcd24f09f0ff3f135575083650ffe924) | Correct ordinary file-selection mapping assignment, empty pattern-message handling and leading-zero path matching. | 89 local fileset, ignore and path tests passed; synthetic fixtures. |
+| [Telegram Web A](https://github.com/krahul70248/telegram-tt/commit/d3c6085b853ed39ee272d591d1b691c09071e0aa) | Reject zero calendar months and invalid explicitly supplied years in date search. | 12 focused regression tests, changed-file lint and strict TypeScript passed; full test configuration missing setup file, broader typecheck exceeded heap limit. |
 
 ## How I work
 
