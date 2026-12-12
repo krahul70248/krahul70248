@@ -89,7 +89,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Thirteen verified review branches containing fourteen tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Eighteen verified review branches containing nineteen tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -107,6 +107,11 @@ Thirteen verified review branches containing fourteen tested fix commits, with f
 | [TharOS](https://github.com/krahul70248/TharOS/commit/4cd564960a176cf8684cb6289e35113e419bc5df) | Keep recurring reminder seconds, memory within length budget and link escaping intact | 5 core tests and Python compilation passed; no live bot restart |
 | [Edu CRM](https://github.com/krahul70248/edu-crm/commit/9ad022b97101be861a17a97a562b357dd0ae913e) | Validate Bearer headers and safely handle absent account/password records during recovery and login | 9 mocked authentication tests passed; no live database or email calls |
 | [Google Cloud Quota Monitoring](https://github.com/krahul70248/quota-monitoring-solution/commit/797d912addd194225d6f1c9a04cff5780cfe94b1) | Validate quoted commas, escaped quotes and duplicates in alert CSV records | 12 standalone Java checks passed; full Maven/cloud integration not run |
+| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI/commit/a9592e37d0f5126f7cef198086f29a1571f0f51e) | Prevent overspending of fractional-paise budgets and explicitly close SQLite connections | 6 API/analytics tests plus frontend checks passed; temporary database and mocked AI |
+| [Aftercheck](https://github.com/krahul70248/aftercheck/commit/8101a6f348e4ea3b508faf70cf090ac8c0f3174c) | Keep invalid date, cyclic YAML and non-file paths from stopping list; prevent .yaml ID collisions and concurrent creation errors | Full lint, typecheck, build and 274 tests passed |
+| [Decision Compass](https://github.com/krahul70248/Decision-Compass/commit/18a1e52286902d22430f36620c5668bbb9883daa) | Separate overlapping criterion and alternative identities in network filtering, edges and focus | Offline saved-state, network, server contract and advisor regression checks passed |
+| [DeepSeek-VL2](https://github.com/krahul70248/DeepSeek-VL2/commit/d64d976c7b3f960b70dfbe5baf6401a2d7f38fac) | Match complete visual-grounding pairs and composite transparent images for JPEG previews | 22 helper tests and compilation passed; no GPU inference |
+| [Google Python Fire](https://github.com/krahul70248/python-fire/commit/b3ee79304c10bbde7d4861d43f5144b7aa96c14a) | Retain positional-only defaults for mixed and built-in callable signatures | 276 local tests passed (Python 3.12) |
 
 ## How I work
 
