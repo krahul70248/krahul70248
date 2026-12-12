@@ -16,7 +16,7 @@ Four independent products spanning commerce, AI learning, business operations an
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
-| **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) |
+| **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) · [Verification](docs/vigilens/verification.md) · [Load-test harness](docs/vigilens/local-load-test.mjs) |
 | **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
 | **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
@@ -34,7 +34,7 @@ I developed Vigilens with my college team to help communities report everyday pr
 - **Resolution workflows:** administrator moderation, status history, progress tracking, feedback and reopening.
 - **Full-stack architecture:** Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL (Neon), Better Auth, Cloudinary, Leaflet and Vercel.
 
-**[Explore Vigilens live](https://vigilens-inky.vercel.app/)** · Developed with my B.Tech project team under the guidance of Dr. Rahul Kumar Verma. The original team source repository is not yet linked.
+**[Explore Vigilens live](https://vigilens-inky.vercel.app/)** · Developed with my B.Tech project team under the guidance of Dr. Rahul Kumar Verma. [Engineering verification](docs/vigilens/verification.md) documents live UI smoke checks; a [local performance probe](docs/vigilens/local-load-test.mjs) was validated against a disposable HTTP fixture (30/30 responses successful). Original team source access and measured Vigilens application load-test results remain pending.
 
 
 ### Engineering evidence
