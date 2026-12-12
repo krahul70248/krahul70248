@@ -89,7 +89,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Eighteen verified review branches containing nineteen tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Twenty-one verified review branches containing twenty-two tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -112,6 +112,9 @@ Eighteen verified review branches containing nineteen tested fix commits, with f
 | [Decision Compass](https://github.com/krahul70248/Decision-Compass/commit/18a1e52286902d22430f36620c5668bbb9883daa) | Separate overlapping criterion and alternative identities in network filtering, edges and focus | Offline saved-state, network, server contract and advisor regression checks passed |
 | [DeepSeek-VL2](https://github.com/krahul70248/DeepSeek-VL2/commit/d64d976c7b3f960b70dfbe5baf6401a2d7f38fac) | Match complete visual-grounding pairs and composite transparent images for JPEG previews | 22 helper tests and compilation passed; no GPU inference |
 | [Google Python Fire](https://github.com/krahul70248/python-fire/commit/b3ee79304c10bbde7d4861d43f5144b7aa96c14a) | Retain positional-only defaults for mixed and built-in callable signatures | 276 local tests passed (Python 3.12) |
+| [psutil (Linux monitoring)](https://github.com/krahul70248/psutil/commit/6a276c7acae49c7fe0ad41116b80200cc9f42ae1) | Normalize coretemp paths and thermal threshold units; isolate bad fan samples and gracefully handle missing battery sysfs. | 16 focused tests passed, 2 skipped; C extension built; personal review only under upstream AI policy. |
+| [Holidays](https://github.com/krahul70248/holidays/commit/f0da175b49d7bff33a19e2b1739e7c1f27795edf) | Escape iCalendar TEXT delimiters and newlines; use four-digit early years. | 184 focused and related tests passed. |
+| [Qubes OS admin client](https://github.com/krahul70248/qubes-core-admin-client/commit/fda056760213826f45eb9bfc8aad88d4b7e8c9ff) | Validate malformed/negative volume sizes and reject invalid CLI resize before API call. | 14 focused mocked unit/CLI tests passed; 9 wider-suite environment errors from missing `column`; no live VM or storage operation. |
 
 ## How I work
 
