@@ -89,7 +89,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Twenty-one verified review branches containing twenty-two tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Twenty-three verified review branches containing twenty-four tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -115,6 +115,8 @@ Twenty-one verified review branches containing twenty-two tested fix commits, wi
 | [psutil (Linux monitoring)](https://github.com/krahul70248/psutil/commit/6a276c7acae49c7fe0ad41116b80200cc9f42ae1) | Normalize coretemp paths and thermal threshold units; isolate bad fan samples and gracefully handle missing battery sysfs. | 16 focused tests passed, 2 skipped; C extension built; personal review only under upstream AI policy. |
 | [Holidays](https://github.com/krahul70248/holidays/commit/f0da175b49d7bff33a19e2b1739e7c1f27795edf) | Escape iCalendar TEXT delimiters and newlines; use four-digit early years. | 184 focused and related tests passed. |
 | [Qubes OS admin client](https://github.com/krahul70248/qubes-core-admin-client/commit/fda056760213826f45eb9bfc8aad88d4b7e8c9ff) | Validate malformed/negative volume sizes and reject invalid CLI resize before API call. | 14 focused mocked unit/CLI tests passed; 9 wider-suite environment errors from missing `column`; no live VM or storage operation. |
+| [Qubes OS admin client](https://github.com/krahul70248/qubes-core-admin-client/commit/7874732ff483f8176b3739fca3386ae7823ccace) | Keep explicit empty note arguments from invoking the editor; handle missing/invalid import files and editor failures. | 14 mocked notes CLI tests passed; no real VM or notes operations. |
+| [Holidays](https://github.com/krahul70248/holidays/commit/6673540719ad3691e26ebb7cc1a3e631f905c5ac) | Respect explicit None in dictionary-style holiday removal without changing omitted-default behavior. | 218 isolated calendar/base/utility/export tests passed. |
 
 ## How I work
 
