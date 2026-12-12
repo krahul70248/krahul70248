@@ -12,7 +12,7 @@ I build AI-enabled software and reliable web products, from business workspaces 
 
 ## Selected projects
 
-Four independent products spanning commerce, AI learning, business operations and decision intelligence, plus a collaborative academic project at IIIT Lucknow. Source and engineering evidence are linked where available.
+Four independent products spanning commerce, AI learning, business operations and decision intelligence, plus a collaborative academic project at IIIT Lucknow and an educational CRM adaptation. Source and engineering evidence are linked where available.
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
@@ -20,7 +20,8 @@ Four independent products spanning commerce, AI learning, business operations an
 | **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) |
 | **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
 | **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664551) |
-| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
+| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48979258791) |
+| **Edu CRM** — educational adaptation | IDURAR-based MERN CRM/ERP; tested request validation, pagination, search and authentication improvements; upstream AGPL-3.0 retained | [Source](https://github.com/krahul70248/edu-crm) · [23 regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48978943287) |
 
 
 ### Vigilens — Community Issue Management Platform
@@ -38,6 +39,15 @@ I developed Vigilens with my college team to help communities report everyday pr
 
 
 ### Engineering evidence
+
+**Latest verified main-branch improvements (12 December 2026):**
+
+- [Edu CRM request handling](https://github.com/krahul70248/edu-crm/commit/f3a96a31e794feb507178678f7ffb70a5939d74f) — literal search, correct URL encoding, bounded pagination, deleted-record filtering and invalid-query rejection; 23/23 dependency-free regression tests passed locally and [in CI](https://github.com/krahul70248/edu-crm/actions/runs/48978943287). Synthetic mocks, not a live MongoDB test.
+- [Decision Compass network and API regression fixes](https://github.com/krahul70248/Decision-Compass/commit/290a839a6e3f29d902c8b52e2e18d033810e3d4d) — separate criterion/alternative identities in filtering, edge selection and focus; correct JSON media-type validation. Local regression suite passed; [current CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48979258791).
+- [VidSense offline and device-model fixes](https://github.com/krahul70248/VidSense-AI/commit/2de14030ba8730467058d3f89d16181cea95dce0) — bounded availability/cancellation and synchronized cache readiness; [offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752282), [browser/extension CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752196) and [Android/iOS build and emulator/simulator CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752408) all passed. Not a signed store release or physical-device certification.
+- [Portfolio QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/48873615755) — automated regression checks passed for links, local assets, PDF resume files, theme, filters and SEO metadata.
+
+**Upstream status checked on 12 December 2026:** three verified merges; five Google quota-monitoring and five DeepSeek-VL2 PRs remain open. The tables below distinguish upstream work from fork-only or review-branch changes.
 
 - **Diksha Enterprises:** documented isolated simulation of 1,000 shoppers across 17 city/state scenarios; 8,068/8,068 request assertions passed, including 1,000 matching checkout retries and 1,000 unique orders. Tests use the Worker with an in-memory SQLite adapter, not production customers. [Store regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) now covers catalog, dashboard, checkout, mocked notifications, and invalid admin API inputs. [Checkout validation PR #1](https://github.com/krahul70248/Diksha-Enterprises/pull/1) and [idempotency-key PR #2](https://github.com/krahul70248/Diksha-Enterprises/pull/2) merged; [latest CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48825913327) passed. Payment processing and courier integration are not enabled, and catalog reference prices are illustrative.
 - **BizPilot AI:** Workers, D1, Auth0 and consent-based Gemini integration. Controlled testing covered 27 signed-in navigation destinations and 100 synthetic scenarios. [Invoice validation fix](https://github.com/krahul70248/BizPilot-AI/pull/15) and [post-merge CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765894243); [V6 decimal-budget regression CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48806016337) passed, including 100 synthetic business scenario checks and 500 simulated tenant isolation checks; payment settlement and independent security assessment remain separate launch gates.
@@ -89,7 +99,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These were prepared as review-branch commits, not upstream merges.** The two Decision Compass fixes now integrated into main are linked in the latest improvements above; deployment status is tracked separately.
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -129,7 +139,7 @@ I prefer small, reviewable changes backed by reproducible examples and regressio
 
 Recent Web3 engineering work (AI-assisted, merged in my coursework repository): [uint256 wallet input validation](https://github.com/krahul70248/Block_Chain/pull/2) and [network/deployment checks](https://github.com/krahul70248/Block_Chain/pull/3). [CI](https://github.com/krahul70248/Block_Chain/actions/runs/48776359596) passed Solidity tests, 19 frontend unit tests, lint and production build. Live wallet testing is pending; this is not an audited production financial application.
 
-Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) ([wallet and storage CI](https://github.com/krahul70248/Blockchain/actions/runs/48804634303)) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) ([mocked authentication regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48803197715); upstream ownership and licensing retained).
+Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) ([wallet and storage CI](https://github.com/krahul70248/Blockchain/actions/runs/48804634303)) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) ([authentication and query regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48978943287); upstream ownership and licensing retained).
 
 ## Get in touch
 
