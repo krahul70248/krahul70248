@@ -89,7 +89,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 
 ### Recent reproducible bug fixes (12 December 2026)
 
-Seven verified review branches, with focused source changes, regression tests and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+Thirteen verified review branches containing fourteen tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
 
 | Project | Defect addressed | Validation |
 | --- | --- | --- |
@@ -100,6 +100,13 @@ Seven verified review branches, with focused source changes, regression tests an
 | [VidSense AI](https://github.com/krahul70248/VidSense-AI/commit/97ea196281527ec744cfadee2e8dc29dfc2a9f7c) | Preserve valid WebVTT cue identifiers, respect zero/negative retrieval limits, reject ambiguous video URLs | 27 isolated Python tests passed; compilation passed |
 | [Decision Compass](https://github.com/krahul70248/Decision-Compass/commit/3307cd86175033f9b2dcb3778ef6867f11c71fc4) | Enforce JSON media type accurately, including valid case-insensitive types | Offline Worker/advisor/saved-state regressions passed using mocks |
 | [Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises/commit/92e460462352ce36edf6610f203de714d72488fc) | Reject malformed Base64 images before saving inventory and return 404 for invalid stored images | Full local test command passed, including 9 checkout/inventory regressions |
+| [Google Python Fire](https://github.com/krahul70248/python-fire/commit/a3b0707060afa3aa3baec053a7c7cd572433bdd5) | Prevent empty leading wraps and handle narrow/exact-fit truncation | 276 local tests and 4 subtests passed |
+| [Google Python Fire](https://github.com/krahul70248/python-fire/commit/462b93423ce9111bb762c71972b296f45077b0a8) | Fall back to original text for unhashable literal input | 274 local tests and 4 subtests passed |
+| [Telegram Web A](https://github.com/krahul70248/telegram-tt/commit/8b5c8836e6f64a9950fdcc52c794df82dfe98318) | Compare sparse array membership symmetrically | 20 new focused checks plus 36 previous assertions; targeted lint/typecheck passed |
+| [DeepSeek-VL2](https://github.com/krahul70248/DeepSeek-VL2/commit/184d25fd59ddf2253eee5ad74be07b5539d34e2c) | Correct conversation defaults, missing separator and independent role copies | 19 isolated helper tests passed; no model weights or GPU inference |
+| [TharOS](https://github.com/krahul70248/TharOS/commit/4cd564960a176cf8684cb6289e35113e419bc5df) | Keep recurring reminder seconds, memory within length budget and link escaping intact | 5 core tests and Python compilation passed; no live bot restart |
+| [Edu CRM](https://github.com/krahul70248/edu-crm/commit/9ad022b97101be861a17a97a562b357dd0ae913e) | Validate Bearer headers and safely handle absent account/password records during recovery and login | 9 mocked authentication tests passed; no live database or email calls |
+| [Google Cloud Quota Monitoring](https://github.com/krahul70248/quota-monitoring-solution/commit/797d912addd194225d6f1c9a04cff5780cfe94b1) | Validate quoted commas, escaped quotes and duplicates in alert CSV records | 12 standalone Java checks passed; full Maven/cloud integration not run |
 
 ## How I work
 
