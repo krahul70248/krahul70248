@@ -6,7 +6,7 @@ I build AI-enabled software and reliable web products, from business workspaces 
 
 **Open to software engineering, AI/ML, Web3 and open-source internship opportunities.**
 
-**[Live engineering portfolio](https://krahul70248.github.io/)** · **[Download SDE resume (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions)
+**[Live engineering portfolio](https://krahul70248.github.io/)** · **[Download SDE resume (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions) · [Recent fixes](#recent-reproducible-bug-fixes-12-december-2026)
 
 *Alternative hosted copy: [portfolio backup](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/).* 
 
@@ -86,6 +86,20 @@ The externally owned pinned repositories are projects I have contributed to, not
 - [Aftercheck HTTP response handling and redaction](https://github.com/krahul70248/aftercheck/pull/1) — merged in my fork; 271 local tests passed.
 - [Google quota CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) — merged in my fork only; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed. Live BigQuery integration not tested.
 - [Google daily quota isolation](https://github.com/krahul70248/quota-monitoring-solution/tree/fix/daily-quota-isolation) — isolated Java regression reproduced cross-metric usage contamination and passed after correction; full Maven/Cloud integration pending.
+
+### Recent reproducible bug fixes (12 December 2026)
+
+Seven verified review branches, with focused source changes, regression tests and transparent AI assistance. **These are branch commits, not upstream merges or production releases.**
+
+| Project | Defect addressed | Validation |
+| --- | --- | --- |
+| [Google Python Fire](https://github.com/krahul70248/python-fire/commit/f974e21dbcb1a0d89e0c5e2f629e8df371f2a115) | Preserve Unicode spelling of bare values and distinct dictionary keys | 275 local tests passed (Python 3.12) |
+| [Telegram Web A](https://github.com/krahul70248/telegram-tt/commit/a569c9011bf7c5126db2cddc421b122fab7ebd0b) | Compare own enumerable object keys before recursive state equality | 36 focused assertions, changed-file lint and typecheck passed; full-project check blocked by heap limit |
+| [Summer of Bitcoin blog](https://github.com/krahul70248/summerofbitcoin.github.io/commit/b76c380cb81da8ac71abb09908b2009ec65553b3) | Fix double-slash post and featured navigation URLs | 6 template/URL checks passed; full Jekyll build not run |
+| [Aftercheck](https://github.com/krahul70248/aftercheck/commit/d7578a46765ba5be24bf024de0d7ef32a3fb078a) | Reject non-finite/overflowed metrics and avoid inherited expression identifiers | Full local lint, typecheck, build and 276 tests passed |
+| [VidSense AI](https://github.com/krahul70248/VidSense-AI/commit/97ea196281527ec744cfadee2e8dc29dfc2a9f7c) | Preserve valid WebVTT cue identifiers, respect zero/negative retrieval limits, reject ambiguous video URLs | 27 isolated Python tests passed; compilation passed |
+| [Decision Compass](https://github.com/krahul70248/Decision-Compass/commit/3307cd86175033f9b2dcb3778ef6867f11c71fc4) | Enforce JSON media type accurately, including valid case-insensitive types | Offline Worker/advisor/saved-state regressions passed using mocks |
+| [Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises/commit/92e460462352ce36edf6610f203de714d72488fc) | Reject malformed Base64 images before saving inventory and return 404 for invalid stored images | Full local test command passed, including 9 checkout/inventory regressions |
 
 ## How I work
 
