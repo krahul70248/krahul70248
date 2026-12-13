@@ -34,6 +34,27 @@ The pilot serves reviewed records in JavaScript and JSON. The evidence handler b
 
 The 14 December 2026 check returned 71 reviewed work, plan and project entries and 101 public evidence entries. These counts describe the release. They are not a count of completed works.
 
+## Reproduce the spending check
+
+The [sample client](spending.mjs) is a small, independent example that uses the public response. It runs on Node.js 24 without dependencies. From a checkout of [this profile repository](https://github.com/krahul70248/krahul70248), run these commands.
+
+```sh
+cd docs/jan-drishti
+node --test spending.test.mjs
+node spending.mjs
+```
+
+The first command after changing directory runs [four offline tests](spending.test.mjs). The second requests the live public ledger. To repeat the check on a saved response, use `node spending.mjs snapshot.json`.
+
+| Work entries in the 0.32.2 snapshot | Count |
+| --- | ---: |
+| Unknown reported expenditure | 69 |
+| Reported zero | 2 |
+| Reported positive amount | 0 |
+| Total reviewed work entries | 71 |
+
+I check for `null` before comparing amounts. In JavaScript, converting `null` with `Number()` would turn an unknown into a zero. The client also rejects duplicate IDs, changed units and unexpected values. It counts reported fields only. It cannot prove that no money was spent. The live totals may change with a new release.
+
 ## Boundaries
 
 The [health response](https://jan-drishti-gules.vercel.app/api/health) identifies the read-only public pilot. The complaint guide helps residents prepare a question and reach the issuing portal. That portal handles official submission and acknowledgement. Use fictional data for demonstrations.

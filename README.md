@@ -16,7 +16,7 @@ I built JAN-DRISHTI to help residents trace a project to its source, compare fin
 
 **Engineering focus** · JavaScript modules, Node.js, SQLite and Vercel. The browser checks public records against release hashes. A matching hash confirms data integrity. Verifying construction still requires a site inspection.
 
-[Explore the audit ledger](https://jan-drishti-gules.vercel.app/#audits) · [Read the engineering case study](docs/jan-drishti/README.md) · [Inspect the public API](https://jan-drishti-gules.vercel.app/api/v1/public/projects)
+[Explore the audit ledger](https://jan-drishti-gules.vercel.app/#audits) · [Read the engineering case study](docs/jan-drishti/README.md) · [Sample code](docs/jan-drishti/spending.mjs) · [Inspect the public API](https://jan-drishti-gules.vercel.app/api/v1/public/projects)
 
 ## Selected projects
 
