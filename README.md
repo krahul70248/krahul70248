@@ -2,13 +2,15 @@
 
 **Software engineering · Applied AI · Reliable web systems**
 
-B.Tech in Computer Science and Artificial Intelligence at **IIIT Lucknow** · Class of 2027
+B.Tech in Computer Science and Artificial Intelligence at **IIIT Lucknow** · Class of 2027 · Founder of BizPilot AI
 
 I build software that makes decisions and data easier to understand. My projects focus on useful interfaces, reliable backend behavior, and regression tests that others can reproduce. I am open to software engineering roles and internships.
 
 **[Download SDE résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [Engineering portfolio](https://krahul70248.github.io/) · [Recruiter brief](https://krahul70248.github.io/brief.html) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Email](mailto:krahul70249@gmail.com)
 
-[Business Operations résumé (PDF)](https://github.com/krahul70248/krahul70248.github.io/blob/main/Rahul_Kumar_Business_Operations_Resume.pdf)
+[Business Operations résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_Business_Operations_Resume.pdf) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions) · [Recent fixes](#recent-reproducible-bug-fixes-12-december-2026)
+
+*Alternative hosted copy: [portfolio backup](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/).*
 
 ## Featured project: JAN-DRISHTI — Civic transparency in Bihar
 
@@ -24,91 +26,20 @@ I built JAN-DRISHTI to help residents trace a project to its source, compare fin
 
 The application repository is private; the public walkthrough, sample client and demo are accessible without repository access. The pilot is independent of government and does not submit official complaints.
 
-## Selected engineering projects
-
-| Project | Engineering focus | Explore |
-| --- | --- | --- |
-| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI) — founder | Inventory, sales analytics, cash-flow planning and evidence-based business scenarios. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [V6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/49158430157) |
-| [VidSense AI](https://github.com/krahul70248/VidSense-AI) | Multilingual video Q&A, reading and speaking practice, spaced review across web and extension. | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/49158405905) |
-| [Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises) | Order requests and inventory on Workers/D1, with idempotent checkout and input validation. | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/49158497371) |
-| [Decision Compass](https://github.com/krahul70248/Decision-Compass) | Deterministic weighted scoring, sensitivity analysis and optional AI explanations. | [Live](https://decision-compass.krahul70248.workers.dev/) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49158415387) |
-| [Edu CRM](https://github.com/krahul70248/edu-crm) — upstream adaptation | Authentication and request-handling regressions in an IDURAR-based MERN CRM/ERP; original upstream licensing retained. | [Regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) |
-| **Vigilens** — team capstone | Community reporting, voting and resolution tracking with my IIIT Lucknow team. | [Live](https://vigilens-inky.vercel.app/) · [Verification notes](docs/vigilens/verification.md) |
-
-The linked CI runs passed when checked on 14 December 2026 (IST). Automated tests are not production customer traffic, payment certification or an independent security audit.
-
-## Open-source contributions
-
-**Merged upstream — 3 verified contributions**
-
-- **Aftercheck:** [Telegram notifications #16](https://github.com/imssurya/aftercheck/pull/16) and [Sentry pagination correctness #17](https://github.com/imssurya/aftercheck/pull/17).
-- **TharOS:** [Schedule parsing, calendar edge cases and memory-safety regression tests #5](https://github.com/tharushaudana/TharOS/pull/5).
-
-**Awaiting upstream review — 10 submissions, not merged**
-
-| Upstream | Work | Pull requests |
-| --- | --- | --- |
-| Google — quota-monitoring-solution | Java quota thresholds, identity and notification correctness, plus Maven documentation. | [#104](https://github.com/google/quota-monitoring-solution/pull/104) · [#105](https://github.com/google/quota-monitoring-solution/pull/105) · [#106](https://github.com/google/quota-monitoring-solution/pull/106) · [#107](https://github.com/google/quota-monitoring-solution/pull/107) · [#108](https://github.com/google/quota-monitoring-solution/pull/108) |
-| DeepSeek-VL2 | Prompt roles, image preview, streaming stops, grounding box validation and background error handling. | [#159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) · [#160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) · [#161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) · [#162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) · [#163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) |
-
-**Review evidence:** [Google #106 current-code Java 11 Maven CI](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49160559312) passed all four regression tests. [DeepSeek #163 review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163; full model inference was not tested. Review requests were posted, not approvals.
-
-Statuses checked on 14 December 2026 (IST). AI assistance was used in parts of development and testing. Fork-only changes and coursework are not counted as independent upstream merges.
-
-## Technical focus
-
-- **Languages and frontend:** JavaScript, Python, SQL, HTML/CSS and React
-- **Backend and data:** Node.js, REST APIs, SQLite, PostgreSQL and Cloudflare D1
-- **Engineering:** Git, GitHub Actions, input validation, debugging, reproducible tests and deployment
-
-[Portfolio QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49156221677) · [Solidity coursework CI](https://github.com/krahul70248/Block_Chain/actions/runs/48777759840) · [Public repositories](https://github.com/krahul70248?tab=repositories) · [Engineering evidence archive](docs/engineering-and-open-source-evidence.md)
-
-## Full engineering portfolio
-
-Expand any section for the original notes, links and test records. Historical results and pull request statuses reflect the dates recorded in the [original profile](https://github.com/krahul70248/krahul70248/blob/709d69f1fb28e3de60dd11fbd24a5cce733e7d5a/README.md).
-
-<details>
-<summary><strong>About me and professional links</strong></summary>
-
-# Rahul Kumar
-
-**Computer Science & Artificial Intelligence · IIIT Lucknow**
-
-I build AI-enabled software and reliable web products, from business workspaces and commerce systems to multilingual learning tools and interactive decision systems. I am especially interested in backend engineering, applied AI, developer tools and systems that can be tested, understood and improved.
-
-**Open to software engineering, AI/ML, Web3 and open-source internship opportunities.**
-
-**[Live engineering portfolio](https://krahul70248.github.io/)** · **[Download SDE resume (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [GitHub contributions](https://github.com/krahul70248?tab=overview) · [Selected projects](#selected-projects) · [Open-source work](#open-source-contributions) · [Recent fixes](#recent-reproducible-bug-fixes-12-december-2026)
-
-*Alternative hosted copy: [portfolio backup](https://rahul-kumar-engineering-portfolio.rahul-kumar-5568.chatgpt.site/).* 
-
-
-
-</details>
-
-<details>
-<summary><strong>Selected projects</strong></summary>
-
 ## Selected projects
 
 Four independent products spanning commerce, AI learning, business operations and decision intelligence, plus a collaborative academic project at IIIT Lucknow and an educational CRM adaptation. Source and engineering evidence are linked where available.
 
 | Project | Product and engineering focus | Explore |
 | --- | --- | --- |
-| **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) · [Verification](docs/vigilens/verification.md) · [Load-test harness](docs/vigilens/local-load-test.mjs) |
-| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48979870807) |
-| **BizPilot AI** | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) |
-| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718639) |
-| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48980639903) |
+| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** — founder | Business operations workspace, inventory and sales analytics, scenario planning, optional AI | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [V6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/49158430157) |
+| **VidSense AI** | Multilingual learning workspace, video and text study, speaking practice and recall | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/VidSense-AI) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/49158405905) |
+| **Diksha Enterprises** | Mobile-first commerce catalog, owner inventory and order management, Cloudflare Worker/D1 API, idempotent checkout | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Diksha-Enterprises) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/49158497371) |
+| **Decision Compass** | Interactive 3D decision graph, deterministic weighted scores, sensitivity analysis, browser-local AI commentary | [Live](https://decision-compass.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/Decision-Compass) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49158415387) |
 | **Edu CRM** — educational adaptation | IDURAR-based MERN CRM/ERP; tested request validation, pagination, search and authentication improvements; upstream AGPL-3.0 retained | [Source](https://github.com/krahul70248/edu-crm) · [32 regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) |
+| **Vigilens** — B.Tech Capstone | Full-stack community issue management with role-based access, evidence uploads, voting, issue lifecycle and feedback. Next.js, TypeScript, PostgreSQL, Prisma | [Live project](https://vigilens-inky.vercel.app/) · [Verification](docs/vigilens/verification.md) · [Load-test harness](docs/vigilens/local-load-test.mjs) |
 
-
-
-
-</details>
-
-<details>
-<summary><strong>Vigilens — Community Issue Management Platform</strong></summary>
+The project CI links were checked on 14 December 2026 (IST). Automated tests are not production customer traffic, payment certification or an independent security audit.
 
 ### Vigilens — Community Issue Management Platform
 
@@ -123,17 +54,14 @@ I developed Vigilens with my college team to help communities report everyday pr
 
 **[Explore Vigilens live](https://vigilens-inky.vercel.app/)** · Developed with my B.Tech project team under the guidance of Dr. Rahul Kumar Verma. [Engineering verification](docs/vigilens/verification.md) documents live UI smoke checks; a [local performance probe](docs/vigilens/local-load-test.mjs) was validated against a disposable HTTP fixture (30/30 responses successful). Original team source access and measured Vigilens application load-test results remain pending.
 
+## Engineering evidence
 
+**Latest portfolio verification (14 December 2026):**
 
+- [Portfolio deployment](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397787) and [QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397831) passed. The public homepage, recruiter brief and both résumé PDFs returned HTTPS 200 and matched the tested files.
+- [Profile evidence QA](https://github.com/krahul70248/krahul70248/actions/runs/49160966720) passed, including offline JAN-DRISHTI sample tests and relative-link checks.
 
-</details>
-
-<details>
-<summary><strong>Engineering evidence</strong></summary>
-
-### Engineering evidence
-
-**Latest verified main-branch improvements (12 December 2026):**
+**Verified main-branch improvements (12 December 2026):**
 
 - [VidSense strict video URLs](https://github.com/krahul70248/VidSense-AI/commit/d08719ac4cf7426aec3e7b4f054b761ca0083b23) and [web/extension research retrieval](https://github.com/krahul70248/VidSense-AI/commit/42166c6d937375d5172fc9a94bab83e72240444b) — reject ambiguous video paths, handle malformed and duplicate research results, preserve whole-phrase matching and validate publication dates. 30 Python and 59 web/extension unit tests passed locally; [offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718639) and [companion/browser CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718640) passed.
 - [Edu CRM session and reset handling](https://github.com/krahul70248/edu-crm/commit/e1e26d363dda2aea1da3a143420989ded9011af7) — scoped logout, validated account IDs and atomic reset-token consumption; 32 mocked tests passed locally and [in CI](https://github.com/krahul70248/edu-crm/actions/runs/48980650630).
@@ -150,68 +78,48 @@ I developed Vigilens with my college team to help communities report everyday pr
 - [VidSense offline and device-model fixes](https://github.com/krahul70248/VidSense-AI/commit/2de14030ba8730467058d3f89d16181cea95dce0) — bounded availability/cancellation and synchronized cache readiness; [offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752282), [browser/extension CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752196) and [Android/iOS build and emulator/simulator CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752408) all passed. Not a signed store release or physical-device certification.
 - [Portfolio QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/48873615755) — automated regression checks passed for links, local assets, PDF resume files, theme, filters and SEO metadata.
 
-**Upstream status checked on 12 December 2026:** three verified merges; five Google quota-monitoring and five DeepSeek-VL2 PRs remain open. The tables below distinguish upstream work from fork-only or review-branch changes.
+**Upstream status checked on 14 December 2026 (IST):** three verified merges; five Google quota-monitoring and five DeepSeek-VL2 PRs remain open. The tables below distinguish upstream work from fork-only or review-branch changes.
 
 - **Diksha Enterprises:** documented isolated simulation of 1,000 shoppers across 17 city/state scenarios; 8,068/8,068 request assertions passed, including 1,000 matching checkout retries and 1,000 unique orders. Tests use the Worker with an in-memory SQLite adapter, not production customers. [Store regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48802488747) now covers catalog, dashboard, checkout, mocked notifications, and invalid admin API inputs. [Checkout validation PR #1](https://github.com/krahul70248/Diksha-Enterprises/pull/1) and [idempotency-key PR #2](https://github.com/krahul70248/Diksha-Enterprises/pull/2) merged; [latest CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/48825913327) passed. Payment processing and courier integration are not enabled, and catalog reference prices are illustrative.
 - **BizPilot AI:** Workers, D1, Auth0 and consent-based Gemini integration. Controlled testing covered 27 signed-in navigation destinations and 100 synthetic scenarios. [Invoice validation fix](https://github.com/krahul70248/BizPilot-AI/pull/15) and [post-merge CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48765894243); [V6 decimal-budget regression CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/48806016337) passed, including 100 synthetic business scenario checks and 500 simulated tenant isolation checks; payment settlement and independent security assessment remain separate launch gates.
-- **VidSense AI:** JavaScript/Python learning workspace, PWA, Chrome extension and mobile release candidate. [Merged input validation](https://github.com/krahul70248/VidSense-AI/pull/25) and [browser/extension/mobile-web CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664463). Six new backup and review-integrity regressions pass across web and extension; [extension package CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664501). 
+- **VidSense AI:** JavaScript/Python learning workspace, PWA, Chrome extension and mobile release candidate. [Merged input validation](https://github.com/krahul70248/VidSense-AI/pull/25) and [browser/extension/mobile-web CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664463). Six new backup and review-integrity regressions pass across web and extension; [extension package CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48805664501).
 - **Decision Compass:** deterministic scoring, accessible controls and CSV formula protection; CI ran actual Qwen2.5-0.5B inference on two comparisons. [Current API regression and inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) passed after correcting invalid request and upstream error handling. The API fixes are deployed to the existing live Decision Compass site (version 13). Browser inference remains device-dependent, and generated commentary is separate from computed rankings.
-
-
-
-</details>
-
-<details>
-<summary><strong>Technical focus</strong></summary>
 
 ## Technical focus
 
 | Area | Technologies and interests |
 | --- | --- |
 | Applied AI | Python, NLP, RAG, Hugging Face, model inference, evaluation |
-| Backend & data | Node.js, REST APIs, SQL, Cloudflare Workers, D1, Auth0 |
-| Product engineering | JavaScript, HTML/CSS, browser APIs, accessibility, local-first design |
+| Backend & data | Node.js, REST APIs, SQL, SQLite, PostgreSQL, Cloudflare Workers, D1, Auth0 |
+| Product engineering | JavaScript, React, HTML/CSS, browser APIs, accessibility, local-first design |
 | Web3 (coursework) | Solidity, Foundry, ethers.js, Ethereum wallet integration and regression testing |
 | Reliability | Git, CI, regression tests, input validation, privacy boundaries, reproducible bug reports |
 
-
-
-</details>
-
-<details>
-<summary><strong>Open-source contributions</strong></summary>
-
 ## Open-source contributions
 
-**Verified upstream merges:** Aftercheck Telegram notifications, Sentry pagination correctness, and TharOS regression coverage. Open and draft submissions are listed separately from merged work.
+**Verified upstream merges — 3:** Aftercheck Telegram notifications, Sentry pagination correctness, and TharOS regression coverage. Ten open upstream submissions (five Google and five DeepSeek) are listed separately from merged work; maintainer approval is pending.
 
 | Upstream project | Contribution | Status |
 | --- | --- | --- |
 | [aftercheck](https://github.com/imssurya/aftercheck/pull/16) | Telegram notification integration with input validation, escaping, token redaction and regression coverage | Merged |
 | [aftercheck #17](https://github.com/imssurya/aftercheck/pull/17) | Reject incomplete Sentry issue counts at pagination limit to prevent misleading monitoring results | Merged; CI passed |
 | [TharOS](https://github.com/tharushaudana/TharOS/pull/5) | Regression coverage for schedule parsing, month-end and leap-year handling, and memory safety | Merged |
-| [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open for review |
-| [Google quota-monitoring-solution #105](https://github.com/google/quota-monitoring-solution/pull/105) | Validate quota thresholds before scanning with Java regression tests and Terraform validation | Ready for review upstream; CLA passed; maintainer checks pending; [Java 11 Maven CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48766162340); no live GCP scan |
-| [Google quota-monitoring-solution #106](https://github.com/google/quota-monitoring-solution/pull/106) | Correct peak quota consumption in notifications | Open for review; CLA passed |
-| [Google quota-monitoring-solution #107](https://github.com/google/quota-monitoring-solution/pull/107) | Isolate daily quota usage per time series | Open for review; CLA passed |
-| [Google quota-monitoring-solution #108](https://github.com/google/quota-monitoring-solution/pull/108) | Preserve distinct per-second quota identities | Open for review; CLA passed |
+| [Google quota-monitoring-solution](https://github.com/google/quota-monitoring-solution/pull/104) | Document regional Maven Central mirror configuration for Java functions, with validation and rollback instructions | Open; CLA passed; [Maven effective-settings CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49160839585) |
+| [Google quota-monitoring-solution #105](https://github.com/google/quota-monitoring-solution/pull/105) | Validate quota thresholds before scanning with Java regression tests and Terraform validation | Ready for review upstream; CLA passed; maintainer checks pending; [Java 11 Maven CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48811028376); no live GCP scan |
+| [Google quota-monitoring-solution #106](https://github.com/google/quota-monitoring-solution/pull/106) | Correct peak quota consumption in notifications | Open; CLA passed; [Java 11 Maven CI: 4/4 tests passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49160559312) · [Review update](https://github.com/google/quota-monitoring-solution/pull/106#issuecomment-7679912148) |
+| [Google quota-monitoring-solution #107](https://github.com/google/quota-monitoring-solution/pull/107) | Isolate daily quota usage per time series | Open; CLA passed; [Targeted CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48811320248) |
+| [Google quota-monitoring-solution #108](https://github.com/google/quota-monitoring-solution/pull/108) | Preserve distinct per-second quota identities | Open; CLA passed; [Targeted CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48822763540) |
 | [DeepSeek-VL2 #159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) | Fix DeepSeekV2 prompt formatting for registered user roles; add dependency-free regression tests | Open for review |
 | [DeepSeek-VL2 #160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) | Fix extreme-aspect-ratio image preview crashes and JPEG data URI MIME type; add Pillow regression tests | Open for review |
 | [DeepSeek-VL2 #161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | Open for review |
-| [DeepSeek-VL2 #162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; five focused regression tests passed | Open for review; full inference pending |
+| [DeepSeek-VL2 #162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; eight focused regression tests passed in latest offline verification | Open for review; full inference pending |
 | [DeepSeek-VL2 #163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) | Propagate generation-thread errors so streaming can terminate; four focused tests passed with the pinned streamer | Open for review; full GPU/model testing pending |
+
+**Review and test evidence (14 December 2026):** [DeepSeek review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163 (3, 6, 4, 8 and 4 tests respectively). Full GPU/model inference was not tested. Google checks were run in the fork; live GCP integration was not tested. Review requests are not approvals.
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
-
-
-
-</details>
-
-<details>
-<summary><strong>Additional verified work in my forks</strong></summary>
-
-### Additional verified work in my forks
+## Additional verified work in my forks
 
 - [Aftercheck npm download metric](https://github.com/krahul70248/aftercheck/tree/feature/npm-downloads-complete-days) — implements [upstream issue #1](https://github.com/imssurya/aftercheck/issues/1) with disjoint complete UTC dates, scoped package support and strict response validation; full lint/typecheck/build and 290 tests passed with synthetic fixtures. Fork review branch only; upstream PR creation unavailable due to permissions.
 - [Aftercheck GitHub metrics completeness](https://github.com/krahul70248/aftercheck/tree/fix/github-incomplete-metric-data) — reject truncated CI/commit pages and incomplete issue searches rather than report misleading monitoring metrics; full lint/typecheck/build and 281 tests passed; fork review branch only, no upstream PR.
@@ -224,14 +132,7 @@ The externally owned pinned repositories are projects I have contributed to, not
 - [Google quota CSV validation](https://github.com/krahul70248/quota-monitoring-solution/pull/1) — merged in my fork only; [Java 11 Maven verify](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48764952765) passed. Live BigQuery integration not tested.
 - [Google daily quota isolation](https://github.com/krahul70248/quota-monitoring-solution/tree/fix/daily-quota-isolation) — isolated Java regression reproduced cross-metric usage contamination and passed after correction; full Maven/Cloud integration pending.
 
-
-
-</details>
-
-<details>
-<summary><strong>Recent reproducible bug fixes (12 December 2026)</strong></summary>
-
-### Recent reproducible bug fixes (12 December 2026)
+## Recent reproducible bug fixes (12 December 2026)
 
 Twenty-eight verified review branches containing twenty-nine tested fix commits, with focused source changes, regression checks and transparent AI assistance. **These were prepared as review-branch commits, not upstream merges.** The two Decision Compass fixes and the VidSense, Edu CRM, BizPilot Python backend and Diksha inventory fixes have now been integrated into their respective main branches and are linked above. Deployment status is tracked separately.
 
@@ -267,12 +168,7 @@ Twenty-eight verified review branches containing twenty-nine tested fix commits,
 | [AboutCode commoncode](https://github.com/krahul70248/commoncode/commit/64044e4abcd24f09f0ff3f135575083650ffe924) | Correct ordinary file-selection mapping assignment, empty pattern-message handling and leading-zero path matching. | 89 local fileset, ignore and path tests passed; synthetic fixtures. |
 | [Telegram Web A](https://github.com/krahul70248/telegram-tt/commit/d3c6085b853ed39ee272d591d1b691c09071e0aa) | Reject zero calendar months and invalid explicitly supplied years in date search. | 12 focused regression tests, changed-file lint and strict TypeScript passed; full test configuration missing setup file, broader typecheck exceeded heap limit. |
 
-
-
-</details>
-
-<details>
-<summary><strong>How I work</strong></summary>
+[Engineering evidence archive](docs/engineering-and-open-source-evidence.md) · [Historical README](https://github.com/krahul70248/krahul70248/blob/709d69f1fb28e3de60dd11fbd24a5cce733e7d5a/README.md) · [Solidity coursework CI](https://github.com/krahul70248/Block_Chain/actions/runs/48777759840)
 
 ## How I work
 
@@ -282,29 +178,12 @@ Recent Web3 engineering work (AI-assisted, merged in my coursework repository): 
 
 Additional learning projects: [Blockchain coursework](https://github.com/krahul70248/Block_Chain) ([Solidity CI: 4 tests, 256 fuzz inputs](https://github.com/krahul70248/Block_Chain/actions/runs/48768485971)) · [Blockchain](https://github.com/krahul70248/Blockchain) ([wallet and storage CI](https://github.com/krahul70248/Blockchain/actions/runs/48804634303)) · [Edu CRM exploration](https://github.com/krahul70248/edu-crm) ([authentication and query regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48978943287); upstream ownership and licensing retained).
 
-
-
-</details>
-
-<details>
-<summary><strong>Get in touch</strong></summary>
-
 ## Get in touch
 
 Interested in building reliable AI products, developer tools and practical software with thoughtful teams.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Browse my repositories](https://github.com/krahul70248?tab=repositories)
-
-
-
-</details>
-
-<details>
-<summary><strong>Independent portfolio hosting</strong></summary>
+[Email: krahul70249@gmail.com](mailto:krahul70249@gmail.com) · [Connect on LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Browse my repositories](https://github.com/krahul70248?tab=repositories)
 
 ### Independent portfolio hosting
 
-All four public entry URLs are hosted on Cloudflare Workers and linked to their GitHub repositories. BizPilot uses its existing independent authenticated deployment; VidSense serves its local-mode web workspace; Decision Compass serves its scoring and optional advice Worker; Diksha's public gateway preserves the original live database and protected owner dashboard. The original Sites URLs remain available. Hosting smoke tests do not imply Google indexing, full payment/courier activation, or every optional AI feature.
-
-
-</details>
+All four public entry URLs are hosted on Cloudflare Workers and linked to their GitHub repositories. BizPilot uses its existing independent authenticated deployment; VidSense serves its local-mode web workspace; Decision Compass serves its scoring and optional advice Worker; Diksha's public gateway preserves the original live database and protected owner dashboard. My [engineering portfolio](https://krahul70248.github.io/) is published through GitHub Pages (Actions deployment); the original Sites URLs remain available. Hosting smoke tests do not imply Google indexing, full payment/courier activation, or every optional AI feature.
