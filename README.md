@@ -13,7 +13,7 @@ I build and test software for business intelligence, learning, commerce, decisio
 ## Engineering at a glance
 
 - **[3 independently merged upstream PRs](#merged-upstream-3)** — Aftercheck and TharOS.
-- **[10 open upstream PRs](#open-upstream-prs-10)** — five Google and five DeepSeek submissions; maintainer review pending.
+- **[12 open upstream PRs](#open-upstream-prs-12)** — six Google and six DeepSeek submissions; maintainer review pending.
 - **[29 tested fix commits across 28 review branches](#recent-reproducible-bug-fixes-12-december-2026)** — review-branch work, not 29 upstream merges.
 - **[Live portfolio](https://krahul70248.github.io/)** — portfolio, both résumés and six project demos reachable over HTTPS; [deployment CI](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397787).
 
@@ -114,9 +114,9 @@ Status verified on 14 December 2026 (IST). Independently merged contributions ar
 | [Aftercheck #17](https://github.com/imssurya/aftercheck/pull/17) | Reject incomplete Sentry issue counts at pagination limit to prevent misleading monitoring results | **Merged**; CI passed |
 | [TharOS #5](https://github.com/tharushaudana/TharOS/pull/5) | Regression coverage for schedule parsing, month-end and leap-year handling, and memory safety | **Merged** |
 
-### Open upstream PRs (10)
+### Open upstream PRs (12)
 
-All ten submissions are open, with no merge conflicts reported at the latest check. They have **not** been merged; upstream maintainer review and approval are pending.
+All twelve submissions are open, with no merge conflicts reported at the latest check. They have **not** been merged; upstream maintainer review and approval are pending.
 
 #### Google — [quota-monitoring-solution](https://github.com/google/quota-monitoring-solution)
 
@@ -127,6 +127,7 @@ All ten submissions are open, with no merge conflicts reported at the latest che
 | [#106](https://github.com/google/quota-monitoring-solution/pull/106) | Correct peak quota consumption in notifications | **Open**; CLA passed; [Java 11 Maven CI: 4/4 tests passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49160559312) · [Review update](https://github.com/google/quota-monitoring-solution/pull/106#issuecomment-7679912148) |
 | [#107](https://github.com/google/quota-monitoring-solution/pull/107) | Isolate daily quota usage per time series | **Open**; CLA passed; [Targeted CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48811320248) |
 | [#108](https://github.com/google/quota-monitoring-solution/pull/108) | Preserve distinct per-second quota identities | **Open**; CLA passed; [Targeted CI passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/48822763540) |
+| [#109](https://github.com/google/quota-monitoring-solution/pull/109) | Advance project-list pagination through empty pages and stop on a missing or empty token | **Open**; [Java 11 Maven: 5/5 tests passed; three baseline failures reproduced](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49163760701) · [Lint passed](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49163760608); no live GCP scan |
 
 #### DeepSeek — [DeepSeek-VL2](https://github.com/deepseek-ai/DeepSeek-VL2)
 
@@ -137,8 +138,9 @@ All ten submissions are open, with no merge conflicts reported at the latest che
 | [#161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) | Correct streamed response truncation at the earliest stop marker, with regression tests | **Open**; review pending |
 | [#162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; eight focused regression tests passed in latest offline verification | **Open**; review pending; full inference pending |
 | [#163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) | Propagate generation-thread errors so streaming can terminate; four focused tests passed with the pinned streamer | **Open**; review pending; full GPU/model testing pending |
+| [#164](https://github.com/deepseek-ai/DeepSeek-VL2/pull/164) | Bound model conversation context without discarding displayed history; handle oversized and unpaired prompts | **Open**; [5/5 offline regressions and compilation passed](https://github.com/krahul70248/DeepSeek-VL2/actions/runs/49163689945); full model inference pending |
 
-**Review and test evidence (14 December 2026, IST):** [DeepSeek review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163 (3, 6, 4, 8 and 4 tests respectively). Full GPU/model inference was not tested. Google checks were run in the fork; live GCP integration was not tested. Review requests are not approvals.
+**Review and test evidence (14 December 2026, IST):** [DeepSeek review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163 (3, 6, 4, 8 and 4 tests respectively). The new #164 adds five focused tests. Full GPU/model inference was not tested. Google checks were run in the fork; live GCP integration was not tested. Review requests are not approvals.
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
