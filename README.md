@@ -1,46 +1,63 @@
 # Rahul Kumar
 
+**Software engineering · Applied AI · Reliable web systems**
+
 B.Tech in Computer Science and Artificial Intelligence at **IIIT Lucknow** · Class of 2027
 
-I build web applications and backend services. I’m especially interested in how software handles incomplete data, failed requests and decisions people need to understand. I’m looking for software engineering roles and internships.
+I build software that makes decisions and data easier to understand. My projects focus on useful interfaces, reliable backend behavior, and regression tests that others can reproduce. I am open to software engineering roles and internships.
 
-[Portfolio](https://krahul70248.github.io/) · [Résumé](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/)
+**[Download SDE résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [Engineering portfolio](https://krahul70248.github.io/) · [Recruiter brief](https://krahul70248.github.io/brief.html) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Email](mailto:krahul70249@gmail.com)
 
-## [JAN-DRISHTI](https://jan-drishti-gules.vercel.app/) · Civic transparency in Bihar
+## Featured project: JAN-DRISHTI — Civic transparency in Bihar
 
 **How much was actually spent on the road to my village?** An approval letter gives one figure. To establish what was paid, you need a different record.
 
-I built JAN-DRISHTI to help residents trace a project to its source, compare financial records and identify missing evidence. The public pilot keeps estimates, approvals and reported spending separate. It directs citizens to official grievance channels.
+I built JAN-DRISHTI to help residents trace a project to its source, compare financial records and identify missing evidence. The public pilot keeps estimates, approvals and reported spending separate and directs citizens to official grievance channels.
 
 [![JAN-DRISHTI homepage with village search and citizen services, captured from the local public build](docs/jan-drishti/dashboard.png)](https://jan-drishti-gules.vercel.app/)
 
-**Engineering focus** · JavaScript modules, Node.js, SQLite and Vercel. The browser checks public records against release hashes. A matching hash confirms data integrity. Verifying construction still requires a site inspection.
+**Engineering focus** · JavaScript modules, Node.js, SQLite and Vercel. The browser checks public records against release hashes. A matching hash confirms data integrity, not the quality or completion of construction.
 
-[Explore the audit ledger](https://jan-drishti-gules.vercel.app/#audits) · [Read the engineering case study](docs/jan-drishti/README.md) · [Sample code](docs/jan-drishti/spending.mjs) · [Inspect the public API](https://jan-drishti-gules.vercel.app/api/v1/public/projects)
+[Live pilot](https://jan-drishti-gules.vercel.app/) · [Audit explorer](https://jan-drishti-gules.vercel.app/#audits) · [Public engineering case study](docs/jan-drishti/README.md) · [Sample client](docs/jan-drishti/spending.mjs) · [Offline regression tests](docs/jan-drishti/spending.test.mjs)
 
-## More projects
+The application repository is private; the public walkthrough, sample client and demo are accessible without repository access. The pilot is independent of government and does not submit official complaints.
 
-| Project | Engineering work |
-| --- | --- |
-| [Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises) | Order requests and inventory on Cloudflare Workers and D1. Checkout retries reuse the original order. |
-| [VidSense AI](https://github.com/krahul70248/VidSense-AI) | Multilingual study tools with video Q&A, reading practice and spaced review across web and extension interfaces. |
-| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI) | Inventory, sales analysis and cash-flow planning for small businesses. |
-| [Decision Compass](https://github.com/krahul70248/Decision-Compass) | Weighted comparisons that show how rankings change as priorities shift. |
-| [Vigilens](docs/vigilens/verification.md) · Team capstone | Community issue reporting, voting and resolution tracking with my IIIT Lucknow team. |
+## Selected engineering projects
 
-## Merged open-source contributions
+| Project | Engineering focus | Explore |
+| --- | --- | --- |
+| [BizPilot AI](https://github.com/krahul70248/BizPilot-AI) — founder | Inventory, sales analytics, cash-flow planning and evidence-based business scenarios. | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [V6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/49158430157) |
+| [VidSense AI](https://github.com/krahul70248/VidSense-AI) | Multilingual video Q&A, reading and speaking practice, spaced review across web and extension. | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/49158405905) |
+| [Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises) | Order requests and inventory on Workers/D1, with idempotent checkout and input validation. | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/49158497371) |
+| [Decision Compass](https://github.com/krahul70248/Decision-Compass) | Deterministic weighted scoring, sensitivity analysis and optional AI explanations. | [Live](https://decision-compass.krahul70248.workers.dev/) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49158415387) |
+| [Edu CRM](https://github.com/krahul70248/edu-crm) — upstream adaptation | Authentication and request-handling regressions in an IDURAR-based MERN CRM/ERP; original upstream licensing retained. | [Regression CI](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) |
+| **Vigilens** — team capstone | Community reporting, voting and resolution tracking with my IIIT Lucknow team. | [Live](https://vigilens-inky.vercel.app/) · [Verification notes](docs/vigilens/verification.md) |
 
-- **Aftercheck** · [Added Telegram notifications](https://github.com/imssurya/aftercheck/pull/16) and [prevented incomplete Sentry issue counts at the pagination limit](https://github.com/imssurya/aftercheck/pull/17).
-- **TharOS** · [Added regression tests](https://github.com/tharushaudana/TharOS/pull/5) for scheduling, calendar edge cases and memory safety.
+The linked CI runs passed when checked on 14 December 2026 (IST). Automated tests are not production customer traffic, payment certification or an independent security audit.
 
-## Tools I work with
+## Open-source contributions
 
-- **Languages and frontend** · JavaScript, Python, SQL, HTML, CSS and React
-- **Backend and data** · Node.js, SQLite, PostgreSQL and Cloudflare D1
-- **Delivery and testing** · Git, GitHub Actions, Vercel, Cloudflare Workers and regression tests
+**Merged upstream — 3 verified contributions**
 
-[GitHub activity](https://github.com/krahul70248?tab=overview) · [Public repositories](https://github.com/krahul70248?tab=repositories)
+- **Aftercheck:** [Telegram notifications #16](https://github.com/imssurya/aftercheck/pull/16) and [Sentry pagination correctness #17](https://github.com/imssurya/aftercheck/pull/17).
+- **TharOS:** [Schedule parsing, calendar edge cases and memory-safety regression tests #5](https://github.com/tharushaudana/TharOS/pull/5).
 
+**Awaiting upstream review — 10 submissions, not merged**
+
+| Upstream | Work | Pull requests |
+| --- | --- | --- |
+| Google — quota-monitoring-solution | Java quota thresholds, identity and notification correctness, plus Maven documentation. | [#104](https://github.com/google/quota-monitoring-solution/pull/104) · [#105](https://github.com/google/quota-monitoring-solution/pull/105) · [#106](https://github.com/google/quota-monitoring-solution/pull/106) · [#107](https://github.com/google/quota-monitoring-solution/pull/107) · [#108](https://github.com/google/quota-monitoring-solution/pull/108) |
+| DeepSeek-VL2 | Prompt roles, image preview, streaming stops, grounding box validation and background error handling. | [#159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) · [#160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) · [#161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) · [#162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) · [#163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) |
+
+Statuses checked on 14 December 2026 (IST). AI assistance was used in parts of development and testing. Fork-only changes and coursework are not counted as independent upstream merges.
+
+## Technical focus
+
+- **Languages and frontend:** JavaScript, Python, SQL, HTML/CSS and React
+- **Backend and data:** Node.js, REST APIs, SQLite, PostgreSQL and Cloudflare D1
+- **Engineering:** Git, GitHub Actions, input validation, debugging, reproducible tests and deployment
+
+[Portfolio QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49156221677) · [Solidity coursework CI](https://github.com/krahul70248/Block_Chain/actions/runs/48777759840) · [Public repositories](https://github.com/krahul70248?tab=repositories) · [Engineering evidence archive](docs/engineering-and-open-source-evidence.md)
 
 ## Full engineering portfolio
 
