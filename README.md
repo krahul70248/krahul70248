@@ -15,7 +15,7 @@ I build and test software for business intelligence, learning, commerce, decisio
 - **[3 independently merged upstream PRs](#merged-upstream-3)** — Aftercheck and TharOS.
 - **[10 open upstream PRs](#open-upstream-prs-10)** — five Google and five DeepSeek submissions; maintainer review pending.
 - **[29 tested fix commits across 28 review branches](#recent-reproducible-bug-fixes-12-december-2026)** — review-branch work, not 29 upstream merges.
-- **[Live portfolio](https://krahul70248.github.io/)** — HTTPS deployment and résumé links verified; [deployment CI](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397787).
+- **[Live portfolio](https://krahul70248.github.io/)** — portfolio, both résumés and six project demos reachable over HTTPS; [deployment CI](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397787).
 
 [Selected projects](#selected-projects) · [Engineering evidence](#engineering-evidence) · [Technical focus](#technical-focus) · [Open-source contributions](#open-source-contributions) · [How I work](#how-i-work) · [Contact](#get-in-touch)
 
@@ -25,14 +25,14 @@ Live products, source code and reproducible engineering evidence. Independent pr
 
 | Project / source | What it does | Demo & verification |
 | --- | --- | --- |
-| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** — founder | Inventory, sales analytics, cash-flow planning and evidence-based AI business scenarios (Workers/D1) | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [V6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/49158430157) |
-| **[VidSense AI](https://github.com/krahul70248/VidSense-AI)** | Multilingual video Q&A, reading, speaking and spaced review across web and Chrome extension | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/49158405905) |
-| **[Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises)** | Mobile-first commerce, owner inventory, order management and idempotent checkout (Workers/D1) | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [Load-test results](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/49158497371) |
-| **[Decision Compass](https://github.com/krahul70248/Decision-Compass)** | Interactive decision graph, weighted scores, sensitivity analysis and optional local AI | [Live](https://decision-compass.krahul70248.workers.dev/) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49158415387) |
-| **[Edu CRM](https://github.com/krahul70248/edu-crm)** — educational adaptation | IDURAR-based MERN CRM/ERP with tested auth, search and pagination improvements; upstream AGPL-3.0 retained | [32 regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) |
-| **Vigilens** — B.Tech Capstone | Team capstone: community reporting, evidence uploads, votes and issue tracking (Next.js/TypeScript/PostgreSQL) | [Live project](https://vigilens-inky.vercel.app/) · [Verification](docs/vigilens/verification.md) · [Load-test harness](docs/vigilens/local-load-test.mjs) |
+| **[BizPilot AI](https://github.com/krahul70248/BizPilot-AI)** — founder | Inventory, sales analytics, cash-flow planning and evidence-based AI business scenarios (Workers/D1) | [Live](https://bizpilot-ai.krahul70248.workers.dev/) · [Source](https://github.com/krahul70248/BizPilot-AI/tree/main/v6) · [Verification](https://github.com/krahul70248/BizPilot-AI/blob/main/v6/docs/production-verification-2026-12-09.md) · [V6 CI](https://github.com/krahul70248/BizPilot-AI/actions/runs/49158430157) · [100 synthetic scenarios and 500 simulated tenant-isolation checks](https://github.com/krahul70248/BizPilot-AI/actions/runs/48806016337) |
+| **[VidSense AI](https://github.com/krahul70248/VidSense-AI)** | Multilingual video Q&A, reading, speaking and spaced review across web and Chrome extension | [Live](https://vidsense-ai.krahul70248.workers.dev/) · [Offline CI](https://github.com/krahul70248/VidSense-AI/actions/runs/49158405905) · [30 Python tests](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718639) · [59 web/extension unit tests](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718640) |
+| **[Diksha Enterprises](https://github.com/krahul70248/Diksha-Enterprises)** | Mobile-first commerce, owner inventory, order management and idempotent checkout (Workers/D1) | [Live](https://diksha-enterprises.krahul70248.workers.dev/) · [8,068 isolated request assertions](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json) · [Regression CI](https://github.com/krahul70248/Diksha-Enterprises/actions/runs/49158497371) |
+| **[Decision Compass](https://github.com/krahul70248/Decision-Compass)** | Interactive decision graph, weighted scores, sensitivity analysis and optional local AI | [Live](https://decision-compass.krahul70248.workers.dev/) · [Inference CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49158415387) · [Qwen2.5-0.5B inference on two comparisons](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) |
+| **[Edu CRM](https://github.com/krahul70248/edu-crm)** — educational adaptation | IDURAR-based MERN CRM/ERP with tested auth, search and pagination improvements; upstream AGPL-3.0 retained | [32 mocked regression tests](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) |
+| **Vigilens** — B.Tech Capstone | Team capstone: community reporting, evidence uploads, votes and issue tracking (Next.js/TypeScript/PostgreSQL) | [Live project](https://vigilens-inky.vercel.app/) · [Live UI smoke-check notes](docs/vigilens/verification.md) · [Fixture-tested load probe](docs/vigilens/local-load-test.mjs) |
 
-The project CI links were checked on 14 December 2026 (IST). Automated tests are not production customer traffic, payment certification or an independent security audit.
+**Availability and validation (14 December 2026, IST):** six project entry points, the portfolio homepage, recruiter brief and both résumé PDFs returned HTTPS 200. This is an availability check, not an end-to-end test of every feature. Linked CI and test results describe their individual scopes; synthetic or mocked tests are not production customer traffic, payment certification or an independent security audit.
 
 ### Featured project: JAN-DRISHTI — Civic transparency in Bihar
 
@@ -66,7 +66,7 @@ I developed Vigilens with my college team to help communities report everyday pr
 **Latest portfolio verification (14 December 2026):**
 
 - [Portfolio deployment](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397787) and [QA](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49160397831) passed. The public homepage, recruiter brief and both résumé PDFs returned HTTPS 200 and matched the tested files.
-- [Profile evidence QA](https://github.com/krahul70248/krahul70248/actions/runs/49160966720) passed, including offline JAN-DRISHTI sample tests and relative-link checks.
+- [Profile evidence QA](https://github.com/krahul70248/krahul70248/actions/runs/49162502449) passed, including offline JAN-DRISHTI sample tests and relative-link checks.
 
 **Verified main-branch improvements (12 December 2026):**
 
@@ -138,7 +138,7 @@ All ten submissions are open, with no merge conflicts reported at the latest che
 | [#162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) | Validate visual grounding rectangles; eight focused regression tests passed in latest offline verification | **Open**; review pending; full inference pending |
 | [#163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) | Propagate generation-thread errors so streaming can terminate; four focused tests passed with the pinned streamer | **Open**; review pending; full GPU/model testing pending |
 
-**Review and test evidence (14 December 2026):** [DeepSeek review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163 (3, 6, 4, 8 and 4 tests respectively). Full GPU/model inference was not tested. Google checks were run in the fork; live GCP integration was not tested. Review requests are not approvals.
+**Review and test evidence (14 December 2026, IST):** [DeepSeek review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163 (3, 6, 4, 8 and 4 tests respectively). Full GPU/model inference was not tested. Google checks were run in the fork; live GCP integration was not tested. Review requests are not approvals.
 
 The externally owned pinned repositories are projects I have contributed to, not projects I own. The contributions in the table are upstream pull requests, not claims of ownership of the original projects. The contributions disclose AI assistance and describe their actual validation.
 
