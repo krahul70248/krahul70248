@@ -8,6 +8,8 @@ I build software that makes decisions and data easier to understand. My projects
 
 **[Download SDE résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · [Engineering portfolio](https://krahul70248.github.io/) · [Recruiter brief](https://krahul70248.github.io/brief.html) · [LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Email](mailto:krahul70249@gmail.com)
 
+[Business Operations résumé (PDF)](https://github.com/krahul70248/krahul70248.github.io/blob/main/Rahul_Kumar_Business_Operations_Resume.pdf)
+
 ## Featured project: JAN-DRISHTI — Civic transparency in Bihar
 
 **How much was actually spent on the road to my village?** An approval letter gives one figure. To establish what was paid, you need a different record.
@@ -48,6 +50,8 @@ The linked CI runs passed when checked on 14 December 2026 (IST). Automated test
 | --- | --- | --- |
 | Google — quota-monitoring-solution | Java quota thresholds, identity and notification correctness, plus Maven documentation. | [#104](https://github.com/google/quota-monitoring-solution/pull/104) · [#105](https://github.com/google/quota-monitoring-solution/pull/105) · [#106](https://github.com/google/quota-monitoring-solution/pull/106) · [#107](https://github.com/google/quota-monitoring-solution/pull/107) · [#108](https://github.com/google/quota-monitoring-solution/pull/108) |
 | DeepSeek-VL2 | Prompt roles, image preview, streaming stops, grounding box validation and background error handling. | [#159](https://github.com/deepseek-ai/DeepSeek-VL2/pull/159) · [#160](https://github.com/deepseek-ai/DeepSeek-VL2/pull/160) · [#161](https://github.com/deepseek-ai/DeepSeek-VL2/pull/161) · [#162](https://github.com/deepseek-ai/DeepSeek-VL2/pull/162) · [#163](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163) |
+
+**Review evidence:** [Google #106 current-code Java 11 Maven CI](https://github.com/krahul70248/quota-monitoring-solution/actions/runs/49160559312) passed all four regression tests. [DeepSeek #163 review update](https://github.com/deepseek-ai/DeepSeek-VL2/pull/163#issuecomment-7679877454) reports 25 focused offline regressions across #159–#163; full model inference was not tested. Review requests were posted, not approvals.
 
 Statuses checked on 14 December 2026 (IST). AI assistance was used in parts of development and testing. Fork-only changes and coursework are not counted as independent upstream merges.
 
