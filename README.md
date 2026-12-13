@@ -8,7 +8,7 @@ I build and test software for business intelligence, learning, commerce, decisio
 
 **[Download SDE résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_SDE_Resume_Updated.pdf)** · **[Live engineering portfolio](https://krahul70248.github.io/)** · [Recruiter brief](https://krahul70248.github.io/brief.html)
 
-[LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Email](mailto:krahul70249@gmail.com) · [Business Operations résumé](https://krahul70248.github.io/Rahul_Kumar_Business_Operations_Resume.pdf) · [GitHub contributions](https://github.com/krahul70248?tab=overview)
+[LinkedIn](https://www.linkedin.com/in/rahul-kumar-k70249/) · [Email](mailto:krahul70249@gmail.com) · **[Business Analytics & Operations résumé (PDF)](https://krahul70248.github.io/Rahul_Kumar_Business_Operations_Resume.pdf)** · [GitHub contributions](https://github.com/krahul70248?tab=overview)
 
 ## Engineering at a glance
 
