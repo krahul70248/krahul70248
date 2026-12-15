@@ -35,6 +35,12 @@ I build practical software and focus on reliability: reproducible bugs, bounded 
 
 The civic pilot helps trace a project to its source, compare financial records and identify missing evidence. A matching release hash establishes data integrity, not construction quality or government verification. The application repository is private; the [public walkthrough](docs/jan-drishti/README.md), [sample client](docs/jan-drishti/spending.mjs) and [offline tests](docs/jan-drishti/spending.test.mjs) are accessible. This is an independent pilot, not an official complaint submission service.
 
+## Systems engineering · Low-level design
+
+[Seat booking under contention](./systems/seat-booking/) · C++17
+
+What happens when 32 threads request the same seat? This example covers mutual exclusion, expiring reservations and late confirmations, with a state diagram and runnable tests.
+
 ## Engineering evidence
 
 | Scope | Reproducible result |
