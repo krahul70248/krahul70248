@@ -48,7 +48,7 @@ The civic pilot helps trace a project to its source, compare financial records a
 | Decision Compass | [Actual Qwen2.5-0.5B inference](https://github.com/krahul70248/Decision-Compass/actions/runs/48802634033) demonstrated on two comparisons in prior CI; browser inference remains device-dependent. |
 | Edu CRM | [Authentication and request validation CI](https://github.com/krahul70248/edu-crm/actions/runs/48980650630) passed on mocked tests, not a live MongoDB test. |
 
-Older test results refer to their linked runs, not a blanket certification of current production. The updated GitHub Pages portfolio was opened and verified on 15 December 2026; the individual project deployments were not all rechecked in this update.
+Older test results refer to their linked runs, not a blanket certification of current production. The updated GitHub Pages portfolio was deployed and opened on 15 December 2026; [10 static checks and seven Chromium smoke tests](https://github.com/krahul70248/krahul70248.github.io/actions/runs/49613832459) passed, including six viewport widths from 320 to 1440px. Individual project deployments were not all rechecked in this update.
 
 ## Technical focus
 
