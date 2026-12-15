@@ -1,7 +1,7 @@
 # Rahul Kumar
 
 **Software engineering · Applied AI · Open-source development**  
-B.Tech. Computer Science and Artificial Intelligence, **IIIT Lucknow (Class of 2027)** · Founder of **BizPilot AI**
+B.Tech. Computer Science and Artificial Intelligence, **IIIT Lucknow (Class of 2027)** 
 
 I build practical software and focus on reliability: reproducible bugs, bounded inputs, meaningful regression tests, accessible interfaces and evidence that can be independently reviewed. I'm open to software engineering roles and internships.
 
