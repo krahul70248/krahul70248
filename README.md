@@ -45,6 +45,26 @@ What happens when 32 threads request the same seat? This example covers mutual e
 
 A bike occupies the last car bay. Which rate applies, and which bay becomes available on exit? Explore the allocation rules, UML diagrams and [three 32-thread tests](./systems/parking-lot/tests.cpp).
 
+### Nine more C++17 design exercises
+
+| Project | Design question |
+| --- | --- |
+| [Elevator](./systems/elevator/) | When should a moving car reverse direction? |
+| [LRU cache](./systems/lru-cache/) | How can a read update recency without a scan? |
+| [Rate limiter](./systems/rate-limiter/) | How do concurrent requests share a token budget? |
+| [Expense sharing](./systems/expense-sharing/) | Who pays the extra paisa when shares are uneven? |
+| [Logging](./systems/logging/) | Can a subscriber register another sink during dispatch? |
+| [Thread pool](./systems/thread-pool/) | What happens to pending futures during shutdown? |
+| [Message queue](./systems/message-queue/) | How can blocked producers and consumers exit cleanly? |
+| [In-memory database](./systems/memory-db/) | How do rows and a secondary index stay consistent? |
+| [Mini Redis](./systems/mini-redis/) | When should a local TCP store reclaim expired keys? |
+
+Run [all 11 test suites](./systems/check.sh) from the repository root on Linux with GCC and GNU coreutils.
+
+```sh
+bash systems/check.sh
+```
+
 ## Engineering evidence
 
 | Scope | Reproducible result |
