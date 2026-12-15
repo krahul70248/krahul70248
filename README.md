@@ -11,7 +11,7 @@ I build practical software and focus on reliability: reproducible bugs, bounded 
 
 - **[3 independently merged upstream PRs](#merged-upstream-3)** — accepted changes to Aftercheck and TharOS.
 - **[34 open upstream PRs across 14 projects](#open-upstream-prs-34)** — submitted for maintainer review, not accepted or merged.
-- **[Decision Compass race-condition fix](https://github.com/krahul70248/Decision-Compass/pull/1)** — three regressions reproduced before the fix; seven provider tests plus offline build and regression suites passed after it.
+- **[Decision Compass race-condition fix](https://github.com/krahul70248/Decision-Compass/pull/1)** — three regressions reproduced before the fix; seven provider tests, build, regression suites and [PR CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49608488415) passed. Merged into main; deployment pending.
 - **[Engineering evidence](#engineering-evidence)** — test results, source code and status linked separately.
 
 [Selected projects](#selected-projects) · [Engineering evidence](#engineering-evidence) · [Technical focus](#technical-focus) · [Open source](#open-source-contributions) · [How I work](#how-i-work) · [Contact](#get-in-touch)
@@ -38,7 +38,7 @@ The civic pilot helps trace a project to its source, compare financial records a
 
 | Scope | Reproducible result |
 | --- | --- |
-| Decision Compass (15 Dec 2026) | [PR #1](https://github.com/krahul70248/Decision-Compass/pull/1) prevents older asynchronous AI responses and timed-out workers from replacing newer reports. Seven provider regressions, Worker build, mocked server route checks, network and saved-state checks passed locally. Review and deployment pending. |
+| Decision Compass (15 Dec 2026) | [PR #1](https://github.com/krahul70248/Decision-Compass/pull/1) prevents older asynchronous AI responses and timed-out workers from replacing newer reports. Seven provider regressions, Worker build, mocked server route checks, network and saved-state checks passed locally. Merged into the project’s main branch after [passing GitHub Actions CI](https://github.com/krahul70248/Decision-Compass/actions/runs/49608488415); production deployment pending. |
 | VidSense | [30 offline Python tests](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718639) and [59 web/extension unit tests](https://github.com/krahul70248/VidSense-AI/actions/runs/48980718640) passed on prior tested revisions; [mobile build and emulator CI](https://github.com/krahul70248/VidSense-AI/actions/runs/48874752408) also passed. |
 | Diksha Enterprises | [8,068 synthetic request assertions](https://github.com/krahul70248/Diksha-Enterprises/blob/main/docs/load-test-results.json), including 1,000 matching checkout retries and 1,000 unique orders. Not production customer traffic. |
 | BizPilot AI | [100 synthetic business scenarios and 500 simulated tenant-isolation checks](https://github.com/krahul70248/BizPilot-AI/actions/runs/48806016337) passed. Payment settlement and independent security assessment remain separate launch gates. |
