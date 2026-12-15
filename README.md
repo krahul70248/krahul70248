@@ -41,6 +41,10 @@ The civic pilot helps trace a project to its source, compare financial records a
 
 What happens when 32 threads request the same seat? This example covers mutual exclusion, expiring reservations and late confirmations, with a state diagram and runnable tests.
 
+[Parking lot with concurrent gates](./systems/parking-lot/) · C++17
+
+A bike occupies the last car bay. Which rate applies, and which bay becomes available on exit? Explore the allocation rules, UML diagrams and [three 32-thread tests](./systems/parking-lot/tests.cpp).
+
 ## Engineering evidence
 
 | Scope | Reproducible result |
