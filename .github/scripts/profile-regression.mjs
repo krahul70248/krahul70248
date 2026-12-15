@@ -95,3 +95,11 @@ test('primary SDE résumé, portfolio and contact links remain easy to find', ()
     assert.ok(intro.includes('](' + target + ')'), 'Missing primary link: ' + target);
   }
 });
+
+test('contributor gates are recorded independently of upstream acceptance', () => {
+  const markdown = readFileSync(resolve(root, 'README.md'), 'utf8');
+  assert.equal((markdown.match(/Open · DCO passed; review pending/g) ?? []).length, 4);
+  assert.equal((markdown.match(/Open · Microsoft CLA passed; review pending/g) ?? []).length, 2);
+  assert.match(markdown, /eight DCO checks passed after all 17 commits were signed off/);
+  assert.doesNotMatch(markdown, /Open · DCO sign-off pending|Open · Microsoft CLA pending/);
+});
