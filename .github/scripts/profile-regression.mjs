@@ -98,8 +98,11 @@ test('primary SDE résumé, portfolio and contact links remain easy to find', ()
 
 test('contributor gates are recorded independently of upstream acceptance', () => {
   const markdown = readFileSync(resolve(root, 'README.md'), 'utf8');
-  assert.equal((markdown.match(/Open · DCO passed; review pending/g) ?? []).length, 4);
-  assert.equal((markdown.match(/Open · Microsoft CLA passed; review pending/g) ?? []).length, 2);
-  assert.match(markdown, /eight DCO checks passed after all 17 commits were signed off/);
+  assert.match(markdown, /Microsoft CLA[^\n]*5\/5 passed/);
+  assert.match(markdown, /AboutCode DCO[^\n]*8\/8 passed/);
+  assert.match(markdown, /Later submissions and hosted CI must be checked separately/);
+  assert.match(markdown, /The new PRs' CLA\/DCO state was not reverified/);
+  assert.match(markdown, /Review and merge decisions remain with maintainers/);
+  assert.match(markdown, /not accepted or merged/);
   assert.doesNotMatch(markdown, /Open · DCO sign-off pending|Open · Microsoft CLA pending/);
 });
